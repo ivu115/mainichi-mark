@@ -1,6 +1,6 @@
 // 毎日マーク — 答えは端末にすぐ保存し、GitHub の非公開リポジトリ study-data に1日1ファイルで同期する
 // 保存名はすべて mm: で始める（同じアドレスで公開しているほかのアプリのデータには触らない）
-const APP_VERSION = '2026-12-17b';  // 公開するたびに sw.js の CACHE と一緒に上げる
+const APP_VERSION = '2026-12-17c';  // 公開するたびに sw.js の CACHE と一緒に上げる
 const PRE = 'mm:';
 const LABEL = { vocab: '単語', p5: 'Part 5', long: '長文' };
 
@@ -120,13 +120,8 @@ const line = (name, states) => `<div class="row"><span>${name}</span><div class=
 const bar = (name, s) => s.n ? `<div class="rate"><span>${name}</span><div class="track"><b style="width:${s.ok / s.n * 100}%"></b></div><span>${s.ok} / ${s.n}</span></div>` : '';
 const time = ms => { const s = Math.round(ms / 1000); return s < 60 ? `${s}秒` : `${Math.floor(s / 60)}分${s % 60}秒`; };
 const md = s => `${+s.slice(5, 7)}月${+s.slice(8)}日`;
-const PACE = { vocab: 18, p5: 35, long: 70 };  // 残り時間の目安（1問あたりの秒数）
+const PACE = { vocab: 8, p5: 25, long: 45 };  // 残り時間の目安（1問あたりの秒数）
 
-function longName(day) {
-  const q = core(day).filter(s => typeOf(s.id) === 'long').map(s => BY_ID[s.id]).filter(Boolean);
-  const parts = [...new Set(q.map(x => x.long.part))];
-  return parts.length === 1 ? `Part ${parts[0]}` : LABEL.long;
-}
 function title(id) {
   const q = BY_ID[id];
   if (!q) return id;
@@ -140,13 +135,14 @@ const V = {
   home() {
     const day = todayDay(), set = core(day), left = set.filter(s => !day.answers[s.id]), done = isDone(day);
     const d = new Date(), monday = addDays(today(), -((d.getDay() + 6) % 7)), n = dayDiff(today(), settings.exam);
-    const states = t => set.filter(s => typeOf(s.id) === t).map(s => !!day.answers[s.id]);
+    const states = f => set.filter(s => BY_ID[s.id] && f(BY_ID[s.id], typeOf(s.id))).map(s => !!day.answers[s.id]);
+    const rows = [[LABEL.vocab, (q, t) => t === 'vocab'], [LABEL.p5, (q, t) => t === 'p5'], ...[6, 7].map(p => [`Part ${p}`, q => q.long?.part === p])];
     const mins = Math.max(1, Math.round(left.reduce((t, s) => t + PACE[typeOf(s.id)], 0) / 60));
     const s = score(day), extra = leftReviews();
     return `<div class="top"><h2>${md(today())}<br>${'日月火水木金土'[d.getDay()]}曜日</h2>${n >= 0 ? `<div class="exam">${md(settings.exam)}のTOEIC${n ? `まで<br><b>${n}日</b>` : '<br><b>今日</b>'}</div>` : ''}</div>
       <div class="week">${[0, 1, 2, 3, 4, 5, 6].map(i => { const k = addDays(monday, i), x = days[k]; return `<span class="${k === today() ? 'now' : ''}">${'月火水木金土日'[i]}${oval(x && isDone(x) ? 'on' : x && Object.keys(x.answers).length ? 'half' : '')}</span>`; }).join('')}</div>
       <section class="sheet"><header>朝のTOEIC<span>${done ? `${s.ok} / ${s.n}問 正解` : `あと${left.length}問、約${mins}分`}</span></header>
-        ${line(LABEL.vocab, states('vocab'))}${line(LABEL.p5, states('p5'))}${line(longName(day), states('long'))}
+        ${rows.map(([name, f]) => [name, states(f)]).filter(([, s]) => s.length).map(([name, s]) => line(name, s)).join('')}
         ${done ? '<button class="ghost" data-do="result">今日の結果を見る</button>' : `<button class="go" data-do="start">${left.length < set.length ? '続きから解く' : '解き始める'}</button>`}
       </section>
       ${done && extra.length ? `<button class="ghost" data-do="extra">残りの復習を解く（${extra.length}問）</button>` : ''}

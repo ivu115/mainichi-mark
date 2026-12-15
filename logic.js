@@ -3,6 +3,7 @@
 //   x: その日の分が終わった後に、追加で解いた復習
 const COUNT = { vocab: 10, p5: 10 };
 const REVIEW_MAX = { vocab: 4, p5: 4, long: 2 };  // 1日に混ぜる復習の上限
+const HARD = 0.7;  // 新しい問題のうち、難しめ（lv 2）から出す割合
 const GAP = [1, 2, 4];  // 間違えた日から 1日後、3日後、7日後になる間隔
 
 const pad = n => String(n).padStart(2, '0');
@@ -48,23 +49,28 @@ function buildSet(Q, days, date) {
 
   const pick = type => {
     const ids = due.filter(r => typeOf(r.id) === type).slice(0, REVIEW_MAX[type]).map(r => r.id);
-    const all = Q[type].map(q => q.id);
-    const fresh = all.filter(id => !last[id]);
+    const all = Q[type].map(q => q.id), room = COUNT[type] - ids.length;
+    const unseen = Q[type].filter(q => !last[q.id]);
+    const hard = unseen.filter(q => q.lv === 2).map(q => q.id), normal = unseen.filter(q => q.lv !== 2).map(q => q.id);
+    // どちらかが足りなくなったら、残っているほうで埋める
+    const n = Math.max(Math.round(room * HARD), room - normal.length);
+    const fresh = [...hard.slice(0, n), ...normal, ...hard.slice(n)];
     // 新しい問題がなくなったら、解いてから日がたったものに戻る
     const again = all.filter(id => last[id] && !busy.has(id)).sort(oldest);
-    return [...ids, ...fresh, ...again].slice(0, COUNT[type]);
+    return [...ids, ...[...fresh, ...again].slice(0, room)];
   };
 
   const longDue = due.filter(r => typeOf(r.id) === 'long');
   const back = longDue.filter(r => setOf(r.id) === setOf(longDue[0].id)).slice(0, REVIEW_MAX.long).map(r => r.id);
-  const open = Q.long.find(l => l.qs.some(q => !last[q.id]));
-  let next = [];
-  if (open) next = open.qs.filter(q => !last[q.id]).map(q => q.id);
-  else {
-    const rest = Q.long.filter(l => !l.qs.some(q => busy.has(q.id))).sort((a, b) => oldest(a.qs[0].id, b.qs[0].id));
-    if (rest.length) next = rest[0].qs.map(q => q.id);
-  }
-  return [...pick('vocab'), ...pick('p5'), ...back, ...next].map(id => ({ id }));
+  // Part 6 と Part 7 を1題ずつ。途中までの長文、難しめ、残りの順に出す
+  const next = part => {
+    const list = Q.long.filter(l => l.part === part), started = l => l.qs.some(q => last[q.id]);
+    const open = list.filter(l => l.qs.some(q => !last[q.id])).sort((a, b) => started(b) - started(a) || b.lv - a.lv || a.id.localeCompare(b.id))[0];
+    if (open) return open.qs.filter(q => !last[q.id]).map(q => q.id);
+    const rest = list.filter(l => !l.qs.some(q => busy.has(q.id))).sort((a, b) => oldest(a.qs[0].id, b.qs[0].id))[0];
+    return rest ? rest.qs.map(q => q.id) : [];
+  };
+  return [...pick('vocab'), ...pick('p5'), ...back, ...next(6), ...next(7)].map(id => ({ id }));
 }
 
 const newDay = (Q, days, date) => ({ date, set: buildSet(Q, days, date), answers: {}, flags: {}, updatedAt: '' });

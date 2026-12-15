@@ -14,9 +14,22 @@ test('問題の番号と選択肢', () => {
   for (const q of all) { assert.equal(new Set(q.c).size, 4, q.id); assert.ok(q.a >= 0 && q.a < 4, q.id); }
 });
 
-test('1日目は単語10、Part 5 10、長文1題', () => {
+test('1日目は単語10、Part 5 10、長文2題（Part 6とPart 7）', () => {
   const n = t => L.buildSet(Q, {}, '2026-12-17').filter(s => L.typeOf(s.id) === t).length;
-  assert.deepEqual([n('vocab'), n('p5'), n('long')], [10, 10, 4]);
+  assert.deepEqual([n('vocab'), n('p5')], [10, 10]);
+  const parts = new Set(L.buildSet(Q, {}, '2026-12-17').filter(s => s.id[0] === 'l').map(s => L.setOf(s.id)));
+  assert.deepEqual([...parts].map(id => Q.long.find(l => l.id === id)).map(l => [l.part, l.lv]), [[6, 2], [7, 2]]);
+});
+
+test('新しい問題の7割は難しめ。なくなったら残りで埋める', () => {
+  const lv = Object.fromEntries([...Q.vocab, ...Q.p5].map(q => [q.id, q.lv])), days = {};
+  for (let i = 0, d = '2026-12-17'; i < 28; i++, d = L.addDays(d, 1)) {
+    const x = L.newDay(Q, days, d), v = x.set.filter(s => s.id[0] === 'v');
+    assert.equal(v.length, 10, d);
+    if (i < 20) assert.equal(v.filter(s => lv[s.id] === 2).length, 7, d);
+    assert.ok(v.every(s => !Object.values(days).some(y => y.answers[s.id])), d);
+    solve(x, () => true); days[d] = x;
+  }
 });
 
 test('間違えた問題は1日後、3日後、7日後に出て、終わる', () => {
@@ -47,7 +60,7 @@ test('全問正解なら14日間、同じ問題は出ない', () => {
     for (const s of x.set) { assert.ok(!seen.has(s.id), s.id); seen.add(s.id); }
     solve(x, () => true); days[d] = x;
   }
-  assert.equal(seen.size, all.length);
+  assert.equal([...seen].filter(id => id[0] === 'l').length, Q.long.flatMap(l => l.qs).length);
 });
 
 test('6割正解で60日続けても、毎日そろい、重複しない', () => {
@@ -55,16 +68,17 @@ test('6割正解で60日続けても、毎日そろい、重複しない', () =>
   for (let i = 0, d = '2026-12-17'; i < 60; i++, d = L.addDays(d, 1)) {
     const x = L.newDay(Q, days, d), ids = x.set.map(s => s.id);
     assert.equal(new Set(ids).size, ids.length, d);
-    assert.ok(ids.filter(id => id[0] === 'v').length >= 1 && ids.length <= 26, `${d} ${ids.length}`);
+    assert.ok(ids.filter(id => id[0] === 'v').length >= 1 && ids.length <= 31, `${d} ${ids.length}`);
     solve(x, () => (k = (k * 7 + 3) % 101) % 10 < 6); days[d] = x;
   }
 });
 
 test('途中でやめた問題は、次の日にまた出る', () => {
   const x = L.newDay(Q, {}, '2026-12-17');
-  x.answers.v001 = { pick: 0, ok: true, ms: 1, at: 'a' };
+  const [a, b] = x.set.map(s => s.id), c = x.set.find(s => s.id[0] === 'l').id;
+  x.answers[a] = { pick: 0, ok: true, ms: 1, at: 'a' };
   const ids = L.buildSet(Q, { '2026-12-17': x }, '2026-12-18').map(s => s.id);
-  assert.ok(ids.includes('v002') && !ids.includes('v001') && ids.includes('l001-1'));
+  assert.ok(ids.includes(b) && !ids.includes(a) && ids.includes(c));
 });
 
 test('2台の記録を合わせても答えが消えない', () => {

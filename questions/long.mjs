@@ -195,4 +195,265 @@ General Manager`,
  { q: 'What does Mr. Lowe say about the front desk staff?', c: ['They could have offered a different room.', 'They gave Ms. Whitfield the wrong key.', 'They were not on duty that night.', 'They repaired the air conditioner.'], tag: '言い換え', why: 'should have moved you to another roomは「別の部屋に移すべきだったのに、しなかった」。空室もあったと書いている。', jp: '受付の従業員について何と言っているか。→ 別の部屋を案内できたはずだ。' },
  { q: 'What has Ms. Whitfield been given?', c: ['A refund for one night', 'A free meal', 'A new credit card', 'A discount on a suite'], tag: '言い換え', why: 'returned the cost of your first nightを言い換えている。スイートは割引ではなく、無料での格上げ。', jp: 'ウィットフィールドさんは何を受け取ったか。→ 1泊分の返金。' },
  { q: 'What should Ms. Whitfield do to receive the upgrade?', c: ['Refer to the letter when booking', 'Reserve a room online', 'Reply within five days', 'Stay for at least three nights'], tag: '言い換え', why: 'mention this letter when you make your reservationを言い換えている。', jp: '部屋の格上げを受けるには何をすべきか。→ 予約のときにこの手紙のことを伝える。' }] },
+
+// ---- ここから難しめ（lv: 2）。新しい問題はこちらを先に出す ----
+{ part: 6, lv: 2, kind: '社内メール', text: `To: Department heads
+From: Martin Oduya, Finance
+Subject: Third-quarter spending
+
+As you are aware, revenue for the second quarter fell slightly short of our projections. [1], we are asking each department to review its planned spending for the remainder of the year. Purchases exceeding $2,000 must now be approved by my office, [2] they were included in the original budget or not. [3]. We expect these measures to be temporary, and we will reassess them [4] the third-quarter results have been finalized.`,
+ qs: [
+ { q: '[1] に入るもの', c: ['Accordingly', 'Nevertheless', 'Meanwhile', 'Likewise'], tag: 'つなぎ言葉', why: '「収入が予想を下回った」→「支出の見直しを求める」という原因と結果なので、Accordingly「それに応じて」。', jp: 'そのため、各部門に今年の残りの支出計画の見直しをお願いします。' },
+ { q: '[2] に入るもの', c: ['whether', 'although', 'unless', 'because'], tag: '接続詞と前置詞', why: '文末のor notと組になるのはwhether。「当初の予算に入っていたかどうかに関係なく」。', jp: '当初の予算に入っていたかどうかに関係なく、2,000ドルを超える購入には承認が必要です。' },
+ { q: '[3] に入る文', c: ['Routine supplies and travel already booked are not affected', 'Revenue has grown in every quarter this year', 'The finance office will be closed until further notice', 'Please submit your receipts for last year'], tag: '文の挿入', why: '新しい規則の説明の続きなので、対象外のものを補足する文が合う。収入が毎期伸びたという文は、最初の文と矛盾する。', jp: '日常の備品と、すでに予約した出張は対象外です。' },
+ { q: '[4] に入るもの', c: ['once', 'during', 'prior to', 'whereas'], tag: '接続詞と前置詞', why: '後ろに文が続き「～したら」の意味になる接続詞once。duringとprior toは前置詞。', jp: '第3四半期の結果が確定したら、見直す予定です。' }] },
+
+{ part: 7, lv: 2, kind: '記事', text: `Bellmont Mill to Begin New Chapter
+
+BELLMONT (October 12)—After standing empty for nearly two decades, the former Bellmont Textile Mill will reopen next spring as a mixed-use complex with apartments, offices, and a food market. Developer Crane & Holt received final approval from the town council on Tuesday.
+
+The vote was far from certain. An earlier plan, submitted three years ago, called for demolishing the mill's brick clock tower, and it drew fierce opposition from residents. "We listened," said project manager Ines Duarte. "The tower is now the centerpiece of the design." The revised plan also sets aside a fifth of the apartments for tenants with modest incomes.
+
+Not everyone is satisfied. Councillor Peter Lang, who cast the only vote against the project, said he worries about traffic on Canal Street, which is already congested at rush hour. In response, Crane & Holt has agreed to pay for a new traffic signal and to run a shuttle to the train station.
+
+Commercial space is already in demand. According to Ms. Duarte, leases have been signed for more than half of the offices.`,
+ qs: [
+ { q: 'What is suggested about the earlier plan?', c: ['It was unpopular with the local community.', 'It was approved by the town council.', 'It included a larger food market.', 'It was proposed by a different company.'], tag: '言い換え', why: 'drew fierce opposition from residents「住民から激しい反対を受けた」を言い換えている。', jp: '前の計画について何が分かるか。→ 地元で評判が悪かった。' },
+ { q: 'The word "modest" in paragraph 2 is closest in meaning to', c: ['limited', 'humble', 'polite', 'shy'], tag: '同じ意味の語を選ぶ問題', why: 'modest incomesは「あまり高くない収入」。ほかの3つは、人柄を表すときのmodestの意味。', jp: 'modestに最も近い意味は。→ 限られた、多くない。' },
+ { q: 'What concern does Mr. Lang express?', c: ['Crowded roads', 'High rents', 'The loss of a historic building', 'A lack of office tenants'], tag: '言い換え', why: 'worries about traffic on Canal Street, which is already congestedを言い換えている。', jp: 'ラングさんは何を心配しているか。→ 道路の混雑。' },
+ { q: 'What has Crane & Holt agreed to do?', c: ['Provide transportation to a station', 'Widen Canal Street', 'Reduce the number of apartments', 'Delay the opening until summer'], tag: '言い換え', why: 'run a shuttle to the train stationを言い換えている。信号の費用は出すが、道を広げるとは書かれていない。', jp: 'クレイン＆ホルトは何をすることに同意したか。→ 駅までの交通手段を用意する。' }] },
+
+{ part: 6, lv: 2, kind: '手紙', text: `Dear Mr. Villanueva,
+
+We are writing in regard to the conference room furniture you ordered on February 8. During a routine inspection, our quality control team discovered that some of the chairs in this series [1] with defective wheels. Although no injuries have been reported, we take such matters seriously. [2], we are replacing all affected chairs free of charge.
+
+[3]. You do not need to return the original chairs; our driver will collect them [4] delivery of the replacements.`,
+ qs: [
+ { q: '[1] に入るもの', c: ['had been fitted', 'had fitted', 'were fitting', 'will be fitted'], tag: '動詞の形', why: '椅子は車輪を「取り付けられた」側で、発見した時より前のことなので、過去完了の受け身。', jp: '一部の椅子に、欠陥のある車輪が取り付けられていたことが分かりました。' },
+ { q: '[2] に入るもの', c: ['Therefore', 'However', 'Otherwise', 'For instance'], tag: 'つなぎ言葉', why: '「重く受け止めている」→「無料で交換する」という理由と結果。', jp: 'そのため、対象の椅子をすべて無料で交換いたします。' },
+ { q: '[3] に入る文', c: ['A representative will call you this week to arrange a convenient date', 'Your payment for the replacements is now overdue', 'We are unable to determine which chairs are defective', 'The chairs are no longer available in your area'], tag: '文の挿入', why: '後ろに配達の手順が続くので、日程の調整についての文が合う。無料の交換なので、支払いの催促は矛盾する。', jp: '今週、担当者がお電話し、ご都合のよい日を決めます。' },
+ { q: '[4] に入るもの', c: ['upon', 'within', 'among', 'onto'], tag: '前置詞', why: 'upon delivery ofで「～の配達のときに」。', jp: '交換品の配達時に、運転手が元の椅子を引き取ります。' }] },
+
+{ part: 7, lv: 2, kind: 'メール2通', text: `[E-mail 1]
+To: Customer Relations, Alderway Rail
+From: Simone Achterberg
+Date: March 3
+Subject: Booking reference KT4471
+
+On February 27, I traveled from Easton to Port Maren on the 7:15 A.M. express. The train left on time but was held outside Graves Junction for almost two hours because of a signal failure. As a result, I missed a client presentation that had taken weeks to prepare.
+
+I understand that delays happen. What troubled me was that no announcement was made for the first fifty minutes. I would like a refund of my fare of $64, and I hope you will look into how staff communicate with passengers.
+
+[E-mail 2]
+To: Simone Achterberg
+From: Declan Moore, Customer Relations
+Date: March 6
+Subject: RE: Booking reference KT4471
+
+Please accept our apologies for your experience on February 27. Under our Passenger Promise, customers delayed by 60 to 119 minutes are entitled to half of their fare, and those delayed by 120 minutes or more receive the full amount. Our records show that your train reached Port Maren 112 minutes late.
+
+However, given the lack of information on board, I have decided to make an exception and refund your ticket in full. The payment will be made to the card you used within seven days.
+
+I have also shared your comments with our training department. They are preparing new guidelines, which will require conductors to make an announcement within ten minutes of any unscheduled stop.`,
+ qs: [
+ { q: 'What is Ms. Achterberg\'s main complaint?', c: ['Passengers were not kept informed.', 'The train departed late.', 'Her ticket was too expensive.', 'A staff member was rude to her.'], tag: '要点を問う問題', why: 'What troubled me was that no announcement was madeとある。遅れ自体は「起こるもの」と理解を示している。', jp: 'アクターバーグさんの主な不満は。→ 乗客に情報が伝えられなかったこと。' },
+ { q: 'According to the Passenger Promise, how much should Ms. Achterberg normally receive?', c: ['$32', '$64', '$112', 'Nothing'], tag: '2つの文書を合わせる問題', why: '遅れは112分で、60～119分なら運賃の半額。1通目の運賃64ドルの半分は32ドル。', jp: '規定では、ふつういくら受け取るはずか。→ 32ドル。' },
+ { q: 'Why does Mr. Moore make an exception?', c: ['He believes the situation was handled poorly.', 'Ms. Achterberg is a frequent traveler.', 'The records of the delay were lost.', 'The client presentation was canceled.'], tag: '言い換え', why: 'given the lack of information on board「車内での情報が足りなかったことを考えて」を言い換えている。', jp: 'ムーアさんはなぜ例外を認めたのか。→ 対応が良くなかったと考えたから。' },
+ { q: 'What will conductors be required to do?', c: ['Explain unexpected stops promptly', 'Complete a report after each trip', 'Offer refunds to delayed passengers', 'Contact the signal operator'], tag: '言い換え', why: 'make an announcement within ten minutes of any unscheduled stopを言い換えている。', jp: '車掌は何をしなければならなくなるか。→ 予定外の停車をすぐに説明する。' }] },
+
+{ part: 6, lv: 2, kind: '記事', text: `Kestrel Outdoor, the maker of hiking and camping gear, announced on Monday that Amara Singh will become its chief executive on January 1. Ms. Singh, [1] joined the company as a product designer in 2009, currently oversees its European operations. She will succeed Roland Pike, who is stepping down after fourteen years. [2]. Analysts have responded [3] to the news, noting that sales in Europe have nearly tripled under her direction. Mr. Pike will stay on as an adviser until June to ensure a smooth [4].`,
+ qs: [
+ { q: '[1] に入るもの', c: ['who', 'she', 'whoever', 'having'], tag: '関係詞', why: 'コンマの間で人を補足説明する関係代名詞。joinedの主語になるのでwho。', jp: 'シンさんは2009年に製品デザイナーとして入社した。' },
+ { q: '[2] に入る文', c: ['During that time, the company grew from 40 employees to more than 900', 'He will begin his new role on January 1', 'The company has not yet chosen a replacement', 'Hiking boots should be cleaned after every use'], tag: '文の挿入', why: 'that timeが直前のfourteen yearsを指す。後任はすでに決まっているので、「まだ選んでいない」は矛盾する。', jp: 'その間に、会社は従業員40人から900人以上に成長した。' },
+ { q: '[3] に入るもの', c: ['favorably', 'favorable', 'favor', 'favored'], tag: '品詞', why: '動詞have respondedを修飾する副詞が入る。', jp: '専門家たちはこの知らせを好意的に受け止めている。' },
+ { q: '[4] に入るもの', c: ['transition', 'translation', 'transaction', 'transmission'], tag: '語彙', why: '社長の交代の話なので「移行、引き継ぎ」のtransition。ほかは「翻訳」「取引」「送信」。', jp: '円滑に引き継ぐため、パイクさんは6月まで顧問として残る。' }] },
+
+{ part: 7, lv: 2, kind: 'チャット', text: `Olga Reyes [2:04 P.M.]
+Quick update on the Fenwick brochure. The client approved the text but wants the cover photo changed. They feel it looks dated.
+
+Tom Adeyemi [2:06 P.M.]
+That photo was their choice in the first place! When do they need it?
+
+Olga Reyes [2:07 P.M.]
+The files still have to be at the printer by noon tomorrow. I asked about moving the deadline, but the trade fair is on Saturday.
+
+Priya Shah [2:09 P.M.]
+I took some shots of their new showroom last month for the Web site project. There are at least two that would work for a cover.
+
+Tom Adeyemi [2:10 P.M.]
+You're a lifesaver. Can you put them in the shared folder?
+
+Priya Shah [2:11 P.M.]
+Uploading now. They're quite large, so give it ten minutes.
+
+Olga Reyes [2:13 P.M.]
+Great. Tom, once you've picked one, could you send me a mock-up by four? I'd like the client to sign off on it before they leave for the day.
+
+Tom Adeyemi [2:14 P.M.]
+Consider it done.`,
+ qs: [
+ { q: 'What problem is being discussed?', c: ['A client has requested a late change.', 'A printer has missed a deadline.', 'A trade fair has been rescheduled.', 'A text contains several errors.'], tag: '主題を問う問題', why: '文章は承認されたが、締め切り前日に表紙の写真を変えるよう求められている。', jp: '何の問題が話されているか。→ 顧客が直前に変更を求めた。' },
+ { q: 'At 2:06 P.M., what does Mr. Adeyemi imply when he writes, "That photo was their choice in the first place"?', c: ['He is surprised by the client\'s opinion.', 'He would like to keep the original text.', 'He took the photo himself.', 'He has not seen the cover.'], tag: '意図を問う問題', why: '「もともと自分たちで選んだ写真なのに」と、古く見えるという顧客の意見に驚いている。', jp: 'この発言は何を示しているか。→ 顧客の意見に驚いている。' },
+ { q: 'What is indicated about Ms. Shah?', c: ['She has worked on another project for the client.', 'She will attend the trade fair.', 'She designed the original cover.', 'She works for the printer.'], tag: '推測する問題', why: '先月、ウェブサイトの仕事で顧客の新しいショールームを撮ったと書いている。', jp: 'シャーさんについて何が分かるか。→ この顧客の別の仕事もした。' },
+ { q: 'What does Ms. Reyes want to do this afternoon?', c: ['Get the client\'s approval', 'Deliver files to the printer', 'Photograph a showroom', 'Extend a deadline'], tag: '言い換え', why: 'sign off onは「～を承認する」。相手が帰る前に承認を得たいと言っている。', jp: 'レイエスさんは今日の午後、何をしたいか。→ 顧客の承認を得る。' }] },
+
+{ part: 6, lv: 2, kind: 'お知らせ', text: `Attention Laurel Street Library Patrons
+
+Beginning on September 6, the library will no longer charge fines for overdue items. Research shows that fines [1] many families from using the library, while doing little to bring materials back on time. [2]. Items not returned within 30 days of the due date will still be considered lost, and borrowers will be billed for their [3]. Existing fines will be cleared automatically, so there is no need for patrons to take any [4].`,
+ qs: [
+ { q: '[1] に入るもの', c: ['discourage', 'discouraging', 'are discouraged', 'to discourage'], tag: '動詞の形', why: 'that節の述語が必要で、目的語many familiesがあるので能動態。discourage A from doingで「Aに～する気をなくさせる」。', jp: '延滞料が原因で、多くの家族が図書館を利用しにくくなっています。' },
+ { q: '[2] に入る文', c: ['This does not mean, however, that due dates are disappearing', 'As a result, fines will increase next month', 'The library is therefore closing its children\'s section', 'Most families prefer to buy their own books'], tag: '文の挿入', why: '後ろに「30日以内に返さなければ紛失扱い」と続くので、返却期限はなくならないという文が合う。', jp: 'ただし、返却期限がなくなるわけではありません。' },
+ { q: '[3] に入るもの', c: ['replacement', 'replace', 'replaceable', 'replacing of'], tag: '品詞', why: '所有格theirの後なので名詞。「買い替えの費用」を請求される。', jp: '借りた方に、買い替えの費用を請求します。' },
+ { q: '[4] に入るもの', c: ['action', 'place', 'part', 'notice of'], tag: '語彙（決まった言い方）', why: 'take actionで「行動を起こす」。自動で消えるので、何もしなくてよい。', jp: '今ある延滞料は自動で消えるので、お手続きは必要ありません。' }] },
+
+{ part: 7, lv: 2, kind: '求人とメール', text: `[Advertisement]
+EVENTS COORDINATOR — Marlowe Gardens
+
+Marlowe Gardens, a 40-acre botanical garden, seeks an organized and energetic events coordinator. The coordinator plans weddings, corporate functions, and our annual Lantern Festival.
+
+Requirements
+- At least three years of experience in event planning
+- Excellent written and spoken English
+- Willingness to work most weekends from May through October
+- A valid driver's license
+
+Knowledge of a second language is an advantage. Send a cover letter and résumé to Judith Amsel, Director of Operations, by February 20. Interviews will be held in the first week of March.
+
+[E-mail]
+To: Judith Amsel
+From: Rafael Monteiro
+Date: February 11
+Subject: Events coordinator position
+
+Dear Ms. Amsel,
+
+I am writing to apply for the position of events coordinator. For the past five years, I have worked at the Grand Pavilion Hotel, where I now manage around sixty events a year. I am comfortable with the weekend schedule, as it is much like my current one, and I speak Portuguese and Spanish in addition to English.
+
+One matter I should mention is that I will be out of the country from March 1 to March 9 for a family wedding. I would be happy to speak by video call during that time or to meet in person at any point before I leave.
+
+As it happens, I was a volunteer guide at your Lantern Festival two years ago, and I have wanted to work at the gardens ever since.
+
+Rafael Monteiro`,
+ qs: [
+ { q: 'What is NOT listed as a requirement for the job?', c: ['The ability to speak two languages', 'Past experience in the field', 'Availability on weekends', 'Permission to drive'], tag: '当てはまらないものを選ぶ問題', why: '第2言語はan advantage「あれば有利」で、必須条件ではない。', jp: '応募の条件でないものは。→ 2つの言語を話す力。' },
+ { q: 'What is suggested about Mr. Monteiro\'s current job?', c: ['It requires him to work on weekends.', 'It is in another country.', 'It will end in March.', 'It involves caring for plants.'], tag: '2つの文書を合わせる問題', why: '週末勤務について、今の勤務とmuch like my current one「よく似ている」と書いている。', jp: '今の仕事について何が分かるか。→ 週末も働く。' },
+ { q: 'Why might the interview schedule be a problem for Mr. Monteiro?', c: ['He will be traveling that week.', 'He has to manage an event.', 'He cannot use video calls.', 'He is moving to a new home.'], tag: '2つの文書を合わせる問題', why: '面接は3月の第1週で、モンテイロさんは3月1日から9日まで国外にいる。', jp: '面接の日程がなぜ問題になりうるか。→ その週は旅行中だから。' },
+ { q: 'What does Mr. Monteiro mention about Marlowe Gardens?', c: ['He has helped at one of its events.', 'He was married there.', 'He visits it every year.', 'He once worked there as a gardener.'], tag: '言い換え', why: 'was a volunteer guide at your Lantern Festivalを言い換えている。', jp: 'マーロウ・ガーデンズについて何と述べているか。→ 催しの一つを手伝ったことがある。' }] },
+
+{ part: 6, lv: 2, kind: '契約の案内', text: `Thank you for choosing Northgate Storage. Your rental agreement is renewed on the first day of each month. [1] you wish to end the agreement, you must notify us in writing at least fourteen days in advance. Rent is due on the first of the month, and a late fee of $20 will be [2] to any account not paid by the fifth. [3]. For your own protection, we strongly recommend that your belongings [4] against theft and water damage.`,
+ qs: [
+ { q: '[1] に入るもの', c: ['Should', 'Whether', 'Unless', 'Had'], tag: '動詞の形', why: 'If you should wishのifを省いた倒置で「～したい場合は」。unlessだと「解約したい場合を除いて、書面で知らせる」と逆の意味になる。', jp: '解約をご希望の場合は、14日前までに書面でお知らせください。' },
+ { q: '[2] に入るもの', c: ['applied', 'applying', 'applicable', 'application'], tag: '動詞の形', why: 'be applied toで「～に課される、適用される」。', jp: '5日までにお支払いのない場合、20ドルの延滞料がかかります。' },
+ { q: '[3] に入る文', c: ['If payment is not received within thirty days, access to your unit will be suspended', 'We are pleased to offer a discount on moving boxes', 'The late fee was removed from all agreements last year', 'Your unit is located on the ground floor'], tag: '文の挿入', why: '支払いが遅れたときの説明が続いている。延滞料がなくなったという文は、直前の内容と矛盾する。', jp: '30日以内にお支払いがない場合、保管庫を利用できなくなります。' },
+ { q: '[4] に入るもの', c: ['be insured', 'are insuring', 'insure', 'to be insured'], tag: '動詞の形', why: 'recommend that～の節では動詞は原形。荷物は「保険をかけられる」側なので、受け身のbe insured。', jp: '盗難と水ぬれに備えて、荷物に保険をかけることを強くお勧めします。' }] },
+
+{ part: 7, lv: 2, kind: '3つの文書', text: `[Web page]
+Tidewater Cooking School — Weekend Classes in April
+
+Class A: Fresh Pasta, Saturday, April 4, 10:00 A.M. ($75)
+Class B: Knife Skills, Sunday, April 12, 1:00 P.M. ($60)
+Class C: Bread Baking, Saturday, April 18, 9:00 A.M. ($85)
+Class D: Seafood Basics, Sunday, April 26, 2:00 P.M. ($95)
+
+Groups of four or more receive 10 percent off. Aprons and ingredients are provided. Classes canceled by the school will be refunded or moved to another date.
+
+[E-mail 1]
+To: Tidewater Cooking School
+From: Helena Brandt
+Date: March 28
+Subject: Booking for five
+
+Hello,
+Five of us from the accounting team would like to take a class together. We had hoped to do the pasta class, but one of my colleagues is away that weekend. The bread class would suit everyone. Is there still room? One person in our group does not eat dairy products. Please let me know whether that would be a problem.
+Helena Brandt
+
+[E-mail 2]
+To: Helena Brandt
+From: Luca Ferri
+Date: March 29
+Subject: RE: Booking for five
+
+Dear Ms. Brandt,
+We have exactly five places left, and I have reserved them for you until Wednesday. Dairy is no trouble. I'll simply use olive oil instead of butter for that person.
+
+Please note one change: we are having a new oven put in that morning, so the class will begin three hours later than the time listed on our Web site. I hope this is still convenient.
+Luca Ferri`,
+ qs: [
+ { q: 'On what date does Ms. Brandt want to take a class?', c: ['April 18', 'April 4', 'April 12', 'April 26'], tag: '2つの文書を合わせる問題', why: 'The bread class would suit everyone.とあり、ウェブページではパンの教室は4月18日。', jp: 'ブラントさんが受けたい日は。→ 4月18日。' },
+ { q: 'What is true about Ms. Brandt\'s group?', c: ['It qualifies for a discount.', 'It has attended a class before.', 'It must bring its own aprons.', 'It has paid in advance.'], tag: '2つの文書を合わせる問題', why: '5人のグループで、4人以上は10パーセント引きになる。', jp: 'ブラントさんのグループについて正しいのは。→ 割引を受けられる。' },
+ { q: 'What time will the class begin?', c: ['12:00 noon', '9:00 A.M.', '10:00 A.M.', '1:00 P.M.'], tag: '2つの文書を合わせる問題', why: 'ウェブページでは午前9時開始で、3時間遅くなるので正午。', jp: '教室は何時に始まるか。→ 正午。' },
+ { q: 'Why will the starting time be changed?', c: ['Some equipment is being installed.', 'The instructor has another class.', 'Ingredients will arrive late.', 'A participant requested it.'], tag: '言い換え', why: 'having a new oven put inを、設備の設置と言い換えている。', jp: '開始時間はなぜ変わるのか。→ 設備を取り付けるから。' },
+ { q: 'What does Mr. Ferri offer to do?', c: ['Adjust a recipe', 'Extend a payment deadline', 'Add an extra place', 'Give a private lesson'], tag: '言い換え', why: 'バターの代わりにオリーブ油を使うと言っている。', jp: 'フェリさんは何をすると言っているか。→ 作り方を調整する。' }] },
+
+{ part: 6, lv: 2, kind: 'メール', text: `To: Beatriz Coelho
+From: Henrik Dahl
+Subject: Speaking invitation
+
+Dear Dr. Coelho,
+
+On behalf of the Northern Water Association, I would like to invite you to speak at our annual conference in Bergen on November 12. Your recent article on coastal flooding was widely [1] among our members, many of whom work in city planning. We would be honored if you [2] the opening address. [3]. The association will, of course, cover your travel and accommodation. As the program will be printed in early September, we would appreciate [4] from you by August 20.`,
+ qs: [
+ { q: '[1] に入るもの', c: ['discussed', 'discussing', 'discussion', 'discuss'], tag: '動詞の形', why: '記事は「話題にされた」側なので受け身。', jp: '先生の最近の記事は、会員の間で広く話題になりました。' },
+ { q: '[2] に入るもの', c: ['would deliver', 'have delivered', 'delivering', 'to deliver'], tag: '動詞の形', why: 'We would be honored if you would～で「～していただければ光栄です」という丁寧な依頼の形。', jp: '開会の講演をしていただければ光栄です。' },
+ { q: '[3] に入る文', c: ['The talk should last about forty minutes, followed by questions', 'Unfortunately, all speaking slots have been filled', 'Thank you again for speaking at last week\'s event', 'The article will be published in November'], tag: '文の挿入', why: '講演の依頼の直後なので、長さや形式の説明が合う。枠が埋まったという文は、依頼と矛盾する。', jp: '講演は40分ほどで、その後に質疑応答があります。' },
+ { q: '[4] に入るもの', c: ['hearing', 'to hear', 'heard', 'hear'], tag: '動詞の形', why: 'appreciateは動名詞を目的語に取る。', jp: '8月20日までにお返事をいただけると助かります。' }] },
+
+{ part: 7, lv: 2, kind: '報告書', text: `Employee Commuting Survey — Summary
+
+In May, the human resources department surveyed all 640 employees at the Harlow office about how they travel to work. A total of 512 people responded, a considerably higher rate than in our previous survey.
+
+Car use remains high but is falling. Fifty-four percent of respondents drive alone, down from 63 percent three years ago. Most of those who have stopped driving now take the train, which is largely a result of the new station that opened on Mill Road last year.
+
+Cycling has not grown as we had hoped. Although 31 percent said they would consider cycling, only 6 percent do so regularly. Asked what was holding them back, most pointed not to distance or weather but to the absence of showers and secure bicycle storage at the office.
+
+Recommendations
+1. Convert the unused storeroom on the ground floor into a changing area with showers.
+2. Install covered bicycle racks near the east entrance.
+3. Offer a monthly rail pass at a reduced price, funded by renting out surplus parking spaces.
+
+The first two measures could be completed by spring at an estimated cost of $48,000. The third would require no additional funding.`,
+ qs: [
+ { q: 'What is the purpose of the report?', c: ['To present findings and propose improvements', 'To announce a change in parking fees', 'To explain why an office will be moved', 'To compare the costs of two projects'], tag: '目的を問う問題', why: '前半で調査の結果を、後半のRecommendationsで改善案を示している。', jp: '報告書の目的は。→ 結果を示し、改善案を出すこと。' },
+ { q: 'What is indicated about the previous survey?', c: ['A smaller percentage of employees answered it.', 'It was conducted by another company.', 'It did not ask about car use.', 'It took place last year.'], tag: '言い換え', why: '今回の回答率がa considerably higher rate than in our previous surveyとあるので、前回は低かった。', jp: '前回の調査について何が示されているか。→ 回答した従業員の割合が低かった。' },
+ { q: 'According to the report, why do few employees cycle to work?', c: ['The office lacks certain facilities.', 'The roads are dangerous.', 'They live too far away.', 'The weather is often poor.'], tag: '言い換え', why: 'the absence of showers and secure bicycle storageを、設備が足りないと言い換えている。距離や天気ではないとも書かれている。', jp: '自転車通勤が少ないのはなぜか。→ 会社に必要な設備がないから。' },
+ { q: 'How would cheaper rail passes be paid for?', c: ['By leasing parking spaces', 'By raising ticket prices', 'By closing a storeroom', 'By reducing the survey budget'], tag: '言い換え', why: 'funded by renting out surplus parking spacesを言い換えている。', jp: '割引の定期券の費用はどう賄うか。→ 駐車場を貸し出して。' }] },
+
+{ part: 6, lv: 2, kind: '告知', text: `Glenmore Arts Center Seeks Volunteers
+
+The Glenmore Arts Center is looking for volunteers to assist with its summer concert series, [1] runs from June 10 through August 26. Volunteers greet guests, check tickets, and help visitors find their seats. No experience is necessary, [2] a friendly manner is essential. [3]. In return, volunteers receive free admission to [4] concert they do not work at. To apply, visit our Web site by May 15.`,
+ qs: [
+ { q: '[1] に入るもの', c: ['which', 'that', 'where', 'it'], tag: '関係詞', why: 'コンマの後で、runsの主語になる関係代名詞。thatはコンマの後では使えない。', jp: '夏の連続コンサートは、6月10日から8月26日まで開かれます。' },
+ { q: '[2] に入るもの', c: ['but', 'so', 'or', 'since'], tag: '接続詞と前置詞', why: '「経験は不要」と「親しみやすさは必須」を対比するのでbut。', jp: '経験は必要ありませんが、親しみやすい態度は欠かせません。' },
+ { q: '[3] に入る文', c: ['All volunteers must attend a two-hour training session on June 3', 'The concerts have been canceled because of low ticket sales', 'Volunteers will be paid at the end of each month', 'The center has enough staff for the summer'], tag: '文の挿入', why: '条件の説明の続きなので、研修への参加という条件が合う。無料入場がお礼なので、給料が出るという文は合わない。', jp: 'ボランティアの方は全員、6月3日の2時間の研修に参加してください。' },
+ { q: '[4] に入るもの', c: ['any', 'all', 'few', 'most'], tag: '代名詞・限定詞', why: '後ろのconcertが単数なのでany「どの～でも」。all、few、mostの後は複数形になる。', jp: 'お礼として、担当しないコンサートにはどれでも無料で入場できます。' }] },
+
+{ part: 7, lv: 2, kind: '手紙と請求書', text: `[Letter]
+June 2
+Mr. Owen Castellano
+Castellano Design Studio
+
+Dear Mr. Castellano,
+
+Thank you for signing the agreement for your studio renovation. Work will start on Monday, June 15, and should take about four weeks. As we discussed, you will be billed in three parts: 30 percent before work begins, 40 percent when the new walls are finished, and the balance when the job is complete.
+
+Please remove all equipment from the rear workshop before our crew arrives. If you would like us to move anything for you, let me know at least three days in advance, since we would need to bring extra workers.
+
+Sincerely,
+Yvonne Tallis, Tallis Builders
+
+[Invoice]
+Tallis Builders — Invoice 2093
+Date: June 29
+Bill to: Castellano Design Studio
+
+Second payment, studio renovation: $9,600
+Moving of workshop equipment, June 15: $350
+Total due: $9,950
+Payment is due within 14 days. A 2 percent discount applies to the total if it is paid within 5 days.`,
+ qs: [
+ { q: 'What is the main purpose of the letter?', c: ['To confirm arrangements for a project', 'To apologize for a delay', 'To request changes to a contract', 'To advertise a new service'], tag: '目的を問う問題', why: '工事の開始日、支払いの分け方、準備してほしいことを確認している。', jp: '手紙の主な目的は。→ 工事の段取りを確認すること。' },
+ { q: 'In the letter, the word "balance" in paragraph 1 is closest in meaning to', c: ['remainder', 'equality', 'stability', 'comparison'], tag: '同じ意味の語を選ぶ問題', why: '30％、40％に続くthe balanceは「残額」。', jp: 'balanceに最も近い意味は。→ 残り。' },
+ { q: 'What had most likely happened by June 29?', c: ['New walls had been completed.', 'The entire renovation had been finished.', 'The first payment had been returned.', 'The crew had stopped working.'], tag: '2つの文書を合わせる問題', why: '請求書は2回目の支払い分で、手紙によると2回目は新しい壁ができたときに請求される。', jp: '6月29日までに何が起きたと考えられるか。→ 新しい壁が完成した。' },
+ { q: 'What is suggested about Mr. Castellano?', c: ['He asked the builders to move some equipment.', 'He canceled part of the work.', 'He paid the full amount in advance.', 'He plans to open a second studio.'], tag: '2つの文書を合わせる問題', why: '請求書に工房の機器を移動した料金がある。手紙では、頼めば移動すると書いてある。', jp: 'カステラーノさんについて何が分かるか。→ 機器の移動を頼んだ。' },
+ { q: 'By what date must the invoice be paid to receive a discount?', c: ['July 4', 'July 13', 'June 30', 'July 14'], tag: '計算が必要な問題', why: '請求日の6月29日から5日以内なので、7月4日まで。', jp: '割引を受けるには何日までに払う必要があるか。→ 7月4日。' }] },
 ];

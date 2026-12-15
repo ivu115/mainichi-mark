@@ -139,3 +139,143 @@ commitment|n|献身|We thank you for your commitment to the company.|会社へ�
 utilize|v|活用する|The team utilized solar power to cut costs.|そのチームは費用を減らすために太陽光発電を活用した。
 surpass|v|しのぐ|This year's sales surpassed last year's record.|今年の売上は去年の記録をしのいだ。
 concise|a|簡潔な|Please keep your answers concise.|答えは簡潔にしてください。
+alleviate|v|和らげる|The new road will alleviate traffic congestion.|新しい道路は交通渋滞を和らげるだろう。
+discrepancy|n|食い違い|We found a discrepancy between the two reports.|2つの報告書の間に食い違いを見つけた。
+feasible|a|実現可能な|The committee decided the plan was not feasible.|委員会はその計画を実現不可能だと判断した。
+inadvertently|d|うっかり|He inadvertently deleted the file.|彼はうっかりそのファイルを消してしまった。
+streamline|v|（作業を）効率化する|We need to streamline the approval process.|承認の手続きを効率化する必要がある。
+backlog|n|未処理の仕事|The staff worked overtime to clear the backlog.|職員は未処理の仕事を片付けるために残業した。
+meticulous|a|細部まで注意深い|She is meticulous about checking every figure.|彼女は数字を一つ残らず細かく確認する。
+curtail|v|削減する|The company had to curtail its spending.|その会社は支出を削減しなければならなかった。
+influx|n|流入|The town saw an influx of tourists.|その町に観光客がどっと押し寄せた。
+perishable|a|傷みやすい|Perishable goods must be refrigerated.|傷みやすい品物は冷蔵しなければならない。
+respectively|d|それぞれ|Mr. Ito and Ms. Ono joined in May and June, respectively.|伊藤さんと小野さんは、それぞれ5月と6月に入社した。
+procure|v|調達する|The agency will procure medical supplies.|その機関が医療用品を調達する。
+outage|n|停電、停止|The power outage lasted three hours.|停電は3時間続いた。
+viable|a|成り立つ、見込みのある|It is the only viable solution.|それが唯一見込みのある解決策だ。
+consolidate|v|統合する|The firm will consolidate its three offices into one.|その会社は3つの事務所を1つに統合する。
+audit|n|監査|The annual audit begins next week.|年に一度の監査が来週始まる。
+redundant|a|余分な、重複した|Please remove any redundant information.|重複した情報は削除してください。
+virtually|d|ほとんど、事実上|The two products are virtually identical.|2つの製品は事実上同じだ。
+incur|v|（費用・損失を）負う|You may incur extra charges for late payment.|支払いが遅れると、追加料金が発生することがある。
+consensus|n|意見の一致|The members finally reached a consensus.|会員たちはようやく意見の一致に達した。
+pertinent|a|関係のある|Please include all pertinent details.|関係のある詳細はすべて含めてください。
+solicit|v|（意見・寄付などを）求める|We solicit feedback from all our customers.|私たちはすべてのお客様にご意見を求めています。
+contingency|n|不測の事態|We have a plan for every contingency.|あらゆる不測の事態に備えた計画がある。
+cumbersome|a|扱いにくい、面倒な|The old procedure was slow and cumbersome.|以前の手続きは遅くて面倒だった。
+markedly|d|著しく|Profits have improved markedly this year.|今年、利益は著しく改善した。
+disclose|v|公表する|The firm refused to disclose its sources.|その会社は情報源の公表を拒んだ。
+morale|n|士気|The bonus improved staff morale.|賞与で従業員の士気が上がった。
+tangible|a|目に見える、具体的な|The project has produced tangible results.|その計画は目に見える成果を生んだ。
+facilitate|v|円滑にする|The new software will facilitate communication.|新しいソフトウェアは意思疎通を円滑にする。
+liability|n|法的責任|The company accepts no liability for lost items.|紛失物について、会社は責任を負いません。
+impartial|a|公平な|We need an impartial judge for the contest.|コンテストには公平な審査員が必要だ。
+deliberately|d|わざと|He deliberately avoided the question.|彼はわざとその質問を避けた。
+deduct|v|差し引く|The cost will be deducted from your deposit.|費用は保証金から差し引かれます。
+prerequisite|n|前提条件|A driver's license is a prerequisite for the job.|運転免許はその仕事の前提条件だ。
+unprecedented|a|前例のない|The event attracted an unprecedented number of visitors.|その催しには前例のない数の来場者が集まった。
+disrupt|v|中断させる、混乱させる|The storm disrupted train service.|嵐で列車の運行が乱れた。
+logistics|n|物流|She manages logistics for a large retailer.|彼女は大手小売業者の物流を管理している。
+conducive|a|～に適した、助けになる|A quiet room is conducive to study.|静かな部屋は勉強に適している。
+presumably|d|おそらく|The package was presumably lost in the mail.|その荷物はおそらく郵送中に紛失した。
+scrutinize|v|綿密に調べる|The lawyers will scrutinize every line of the contract.|弁護士たちは契約書を一行ずつ綿密に調べる。
+proficiency|n|熟達、技能|The job requires proficiency in two languages.|その仕事には2つの言語の高い運用力が必要だ。
+intricate|a|複雑に入り組んだ|The carpet has an intricate design.|そのじゅうたんには複雑に入り組んだ模様がある。
+hamper|v|妨げる|Bad weather hampered the rescue work.|悪天候が救助活動を妨げた。
+allowance|n|手当|Employees receive a travel allowance.|従業員は出張手当を受け取る。
+negligible|a|ごくわずかな|The difference in price is negligible.|価格の差はごくわずかだ。
+predominantly|d|主に、圧倒的に|The audience was predominantly young people.|観客は主に若い人たちだった。
+delegate|v|（仕事を）任せる|A good manager knows how to delegate tasks.|よい管理職は仕事の任せ方を知っている。
+grievance|n|不平、苦情|Workers can file a grievance with the union.|従業員は組合に苦情を申し立てることができる。
+indispensable|a|不可欠な|Her experience is indispensable to the team.|彼女の経験はチームに不可欠だ。
+bolster|v|強化する|The campaign helped bolster sales.|その宣伝活動は売上を押し上げるのに役立った。
+fluctuation|n|変動|Fluctuations in fuel prices affect airlines.|燃料価格の変動は航空会社に影響する。
+exempt|a|免除された|Charities are exempt from the tax.|慈善団体はその税を免除されている。
+reportedly|d|伝えられるところでは|The company is reportedly planning a merger.|伝えられるところでは、その会社は合併を計画している。
+forfeit|v|失う、没収される|You will forfeit your deposit if you cancel.|取り消すと、保証金は戻りません。
+endeavor|n|努力、試み|We wish you success in your new endeavor.|新しい試みの成功をお祈りします。
+plausible|a|もっともらしい|That is a plausible explanation.|それはもっともらしい説明だ。
+relinquish|v|手放す|He had to relinquish control of the company.|彼は会社の経営権を手放さなければならなかった。
+overhaul|n|全面的な見直し|The tax system needs a complete overhaul.|税制は全面的な見直しが必要だ。
+stagnant|a|停滞した|The housing market has been stagnant for years.|住宅市場は何年も停滞している。
+adversely|d|悪く、不利に|The strike adversely affected production.|ストライキは生産に悪い影響を与えた。
+rectify|v|（誤りを）正す|We will rectify the error immediately.|誤りをただちに正します。
+initiative|n|新たな取り組み|The city launched a recycling initiative.|その市はリサイクルの新しい取り組みを始めた。
+reputable|a|評判のよい|Buy tickets only from a reputable dealer.|切符は評判のよい業者からだけ買いなさい。
+foster|v|育む|The program fosters cooperation between departments.|その制度は部署間の協力を育む。
+depreciation|n|価値の低下、減価償却|The report takes depreciation of equipment into account.|その報告書は設備の減価償却を考慮に入れている。
+arduous|a|骨の折れる|It was a long and arduous journey.|それは長くて骨の折れる旅だった。
+seemingly|d|一見したところ|They solved a seemingly impossible problem.|彼らは一見不可能に見える問題を解いた。
+deter|v|思いとどまらせる|The high price may deter some buyers.|高い価格で買うのをやめる人もいるかもしれない。
+clause|n|（契約の）条項|The contract includes a cancellation clause.|その契約には解約に関する条項がある。
+detrimental|a|有害な|Too much sun is detrimental to the plants.|日光に当てすぎるとその植物に害がある。
+undergo|v|（変化・検査などを）経る|The building will undergo major repairs.|その建物は大規模な修理を受ける。
+retention|n|維持、定着|Better pay led to higher staff retention.|給与が上がり、従業員の定着率が高まった。
+transparent|a|透明性のある|The selection process must be transparent.|選考の過程には透明性がなければならない。
+consistently|d|一貫して|The hotel is consistently rated among the best.|そのホテルは一貫して最高の評価を受けている。
+unveil|v|初めて公開する|The carmaker will unveil its new model in May.|その自動車会社は5月に新型車を初公開する。
+tariff|n|関税|The government lowered the tariff on imported steel.|政府は輸入鋼材の関税を引き下げた。
+ample|a|十分すぎるほどの|There is ample parking behind the store.|店の裏に駐車場がたっぷりある。
+stipulate|v|（条件として）規定する|The contract stipulates a delivery date.|契約書は納品日を規定している。
+milestone|n|節目|The company reached a milestone of one million sales.|その会社は販売100万個という節目に達した。
+sluggish|a|動きの鈍い|Sales were sluggish in the first quarter.|第1四半期の売上は伸び悩んだ。
+solely|d|単独で、もっぱら|The decision was based solely on price.|その決定はもっぱら価格に基づいていた。
+offset|v|相殺する|Higher sales offset the rise in costs.|売上の増加が費用の上昇を相殺した。
+testimonial|n|推薦の言葉|The Web site features testimonials from clients.|そのサイトには顧客の推薦の言葉が載っている。
+eloquent|a|雄弁な|She gave an eloquent speech at the ceremony.|彼女は式典で雄弁な演説をした。
+refurbish|v|改修する、磨き直す|They refurbished the old theater.|彼らは古い劇場を改修した。
+perk|n|（給与以外の）特典|Free lunch is one of the perks of the job.|無料の昼食はその仕事の特典の一つだ。
+strenuous|a|激しい、きつい|Avoid strenuous exercise for a week.|1週間は激しい運動を避けてください。
+abruptly|d|突然|The meeting ended abruptly.|会議は突然終わった。
+reiterate|v|繰り返し述べる|Let me reiterate the main points.|要点を繰り返させてください。
+remittance|n|送金|Please send your remittance by the due date.|期日までにご送金ください。
+lenient|a|寛大な、甘い|The teacher is lenient about late homework.|その先生は宿題の遅れに寛大だ。
+substantiate|v|裏付ける|He could not substantiate his claims.|彼は自分の主張を裏付けられなかった。
+demographics|n|人口統計、客層|The ads are based on the demographics of our readers.|その広告は当誌の読者層に基づいている。
+vulnerable|a|被害を受けやすい|Small firms are vulnerable to price changes.|小さな会社は価格の変化の影響を受けやすい。
+surmount|v|乗り越える|They surmounted many difficulties.|彼らは多くの困難を乗り越えた。
+accolade|n|称賛、賞|The film won accolades from critics.|その映画は評論家から称賛を受けた。
+conspicuous|a|目立つ|Post the sign in a conspicuous place.|その掲示は目立つ場所に貼ってください。
+elicit|v|引き出す|The survey elicited many useful comments.|その調査は多くの役立つ意見を引き出した。
+remainder|n|残り|The remainder of the payment is due in June.|残りの支払いは6月が期限だ。
+coherent|a|筋の通った|The report was clear and coherent.|その報告書は明快で筋が通っていた。
+uphold|v|支持する、守る|We uphold the highest standards of quality.|当社は最高の品質基準を守っています。
+stake|n|出資、利害関係|The investor bought a 10 percent stake in the firm.|その投資家は会社の10パーセントの株式を買った。
+apprehensive|a|不安な|Some workers are apprehensive about the changes.|変化に不安を感じている従業員もいる。
+concurrently|d|並行して|The two courses run concurrently.|2つの講座は並行して行われる。
+discontinue|v|（生産・販売を）打ち切る|They will discontinue this model next year.|来年、この機種の販売は打ち切られる。
+excerpt|n|抜粋|The magazine printed an excerpt from her book.|その雑誌は彼女の本の抜粋を載せた。
+prolonged|a|長引く|The prolonged drought damaged crops.|長引く干ばつで作物が被害を受けた。
+supplement|v|補う|He supplements his income by teaching.|彼は教える仕事で収入を補っている。
+ramification|n|（予期しない）影響|Consider the ramifications of the decision.|その決定が及ぼす影響を考えなさい。
+discretionary|a|自由裁量の|Managers have a small discretionary budget.|管理職には自由に使える少額の予算がある。
+vacate|v|立ち退く、空ける|Guests must vacate their rooms by 11:00.|お客様は11時までに部屋を空けなければならない。
+collateral|n|担保|The bank accepted the house as collateral.|銀行はその家を担保として認めた。
+dormant|a|休止中の|The account has been dormant for two years.|その口座は2年間使われていない。
+liquidate|v|（資産を）売却して現金化する|The company was forced to liquidate its assets.|その会社は資産を売却せざるをえなかった。
+outlook|n|見通し|The economic outlook is bright.|経済の見通しは明るい。
+bulky|a|かさばる|Bulky items cost more to ship.|かさばる品物は送料が高い。
+initiate|v|開始する、起こす|The buyer must initiate the return process.|返品の手続きは買い手が始めなければならない。
+proponent|n|支持者|She is a proponent of flexible working hours.|彼女は柔軟な勤務時間の支持者だ。
+notable|a|注目に値する|There was a notable increase in sales.|売上に注目すべき増加があった。
+tackle|v|（問題に）取り組む|The mayor promised to tackle the housing shortage.|市長は住宅不足に取り組むと約束した。
+acquisition|n|買収|The acquisition of the smaller firm took a year.|小さい会社の買収には1年かかった。
+imperative|a|絶対に必要な|It is imperative that we act quickly.|すぐに行動することが絶対に必要だ。
+mandate|v|（法律などで）義務づける|The law mandates regular safety checks.|その法律は定期的な安全点検を義務づけている。
+courier|n|宅配業者|The documents were sent by courier.|書類は宅配業者で送られた。
+superfluous|a|不必要な、余計な|The last paragraph is superfluous.|最後の段落は余計だ。
+concede|v|（しぶしぶ）認める|He conceded that the plan had problems.|彼はその計画に問題があると認めた。
+petition|n|嘆願書|Residents signed a petition against the project.|住民たちはその計画に反対する嘆願書に署名した。
+reciprocal|a|相互の|The two libraries have a reciprocal agreement.|2つの図書館は相互に協定を結んでいる。
+garner|v|（支持・評価を）集める|The product garnered praise from users.|その製品は利用者から称賛を集めた。
+infringement|n|侵害|The company sued for patent infringement.|その会社は特許の侵害で訴えた。
+competent|a|有能な|We are looking for a competent accountant.|有能な会計士を探している。
+persist|v|続く、持続する|If the problem persists, call a technician.|問題が続く場合は技術者に電話してください。
+hospitality|n|もてなし|Thank you for your warm hospitality.|温かいおもてなしに感謝します。
+ongoing|a|進行中の|The investigation is still ongoing.|調査はまだ進行中だ。
+prohibit|v|禁止する|The rules prohibit parking here.|規則ではここに駐車することを禁じている。
+adherence|n|（規則の）順守|Strict adherence to the rules is required.|規則を厳しく守ることが求められる。
+exquisite|a|この上なく美しい|The shop sells exquisite jewelry.|その店はこの上なく美しい宝石を売っている。
+embark|v|（新しいことに）乗り出す|The firm will embark on a new project.|その会社は新しい計画に乗り出す。
+workforce|n|全従業員|The company plans to expand its workforce by 10 percent.|その会社は従業員数を10パーセント増やす計画だ。
+seasoned|a|経験豊富な|The tour is led by a seasoned guide.|その旅行は経験豊富なガイドが案内する。
