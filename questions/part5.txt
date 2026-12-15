@@ -1,0 +1,141 @@
+# 英文|正解;誤答;誤答;誤答|分野|解説|訳　（正解は必ず先頭に書く。並び順は build.mjs が入れ替える。行は追加だけにし、途中に挿入しない）
+The marketing team postponed the product launch ------- the packaging supplier missed its delivery deadline.|because;due to;despite;during|接続詞と前置詞|後ろに「主語＋動詞」が続くので接続詞が入る。due to、despite、duringはどれも前置詞で、後ろには名詞が来る。|梱包業者が納期に遅れたため、マーケティング部は製品の発売を延期した。
+All visitors must sign in at the front desk ------- entering the laboratory.|before;while;until;so|接続詞と前置詞|「研究室に入る前に」。before＋動名詞の形。while enteringは「入りながら受付をする」となり意味が合わない。untilとsoも意味が合わない。|来訪者は全員、研究室に入る前に受付で記名しなければならない。
+Ms. Alvarez was praised for her ------- handling of the customer complaint.|professional;professionally;profession;professionalism|品詞|名詞handlingを修飾する形容詞が入る。professionallyは副詞、professionとprofessionalismは名詞。|アルバレスさんは、顧客の苦情への専門家らしい対応をほめられた。
+The revised safety guidelines will take ------- on the first of next month.|effect;effective;effectively;effected|語彙（決まった言い方）|take effectで「効力を持つ、施行される」。takeの目的語なので名詞が入る。|改訂された安全指針は来月1日に施行される。
+Sales of the new tablet have increased ------- since the television campaign began.|steadily;steady;steadiness;steadied|品詞|動詞have increasedを修飾する副詞が入る。steadyは形容詞、steadinessは名詞。|新しいタブレットの売上は、テレビ広告が始まって以来、着実に伸びている。
+Employees who wish to attend the workshop should submit ------- registration forms by Friday.|their;them;theirs;they|代名詞|名詞registration formsの前なので所有格が入る。|研修に参加したい従業員は、金曜日までに登録用紙を提出してください。
+The contract ------- by both parties at yesterday's meeting.|was signed;signed;has signed;is signing|動詞の形|契約書は「署名される」側なので受け身。yesterday'sがあるので過去形になる。|契約書は昨日の会議で両者によって署名された。
+------- the heavy rain, the outdoor concert attracted more than two thousand people.|Despite;Although;However;Because|接続詞と前置詞|後ろが名詞the heavy rainだけなので前置詞が入る。althoughとbecauseは接続詞、howeverは副詞。|大雨にもかかわらず、野外コンサートには2,000人を超える人が集まった。
+Mr. Tanaka is responsible ------- coordinating travel arrangements for the sales team.|for;to;with;about|前置詞|be responsible forで「～を担当している」。|田中さんは営業チームの出張の手配を担当している。
+The company plans to ------- its operations into Southeast Asia next year.|expand;expend;express;expose|語彙|expand A into Bで「AをBに広げる」。expendは「費やす」で、形が似たひっかけ。|その会社は来年、東南アジアに事業を広げる予定だ。
+Because the conference room was ------- booked, the meeting was held online.|already;yet;ever;alone|語彙（副詞）|already bookedで「すでに予約されている」。yetとeverはふつう否定文や疑問文で使う。aloneは「～だけで」。|会議室がすでに予約されていたため、会議はオンラインで開かれた。
+The hotel offers free shuttle service to guests ------- stay for three nights or more.|who;whose;which;whom|関係詞|先行詞guestsは人で、後ろの動詞stayの主語になるのでwhoが入る。|そのホテルは、3泊以上する宿泊客に無料の送迎を提供している。
+Mr. Osei will lead the project until a permanent manager -------.|is hired;will be hired;hiring;to hire|動詞の形|untilなど時を表す節では、未来のことも現在形で表す。will be hiredは使えない。|正式な責任者が採用されるまで、オセイさんがプロジェクトを率いる。
+The new software is ------- easier to use than the previous version.|much;very;so;too|比較|比較級easierを強めるのはmuch。very、so、tooは比較級を直接修飾できない。|新しいソフトウェアは前の版よりずっと使いやすい。
+Please review the attached document ------- and let us know if any corrections are needed.|carefully;careful;caring;care|品詞|動詞reviewを修飾する副詞が入る。|添付の書類を注意深く確認し、修正が必要な場合はお知らせください。
+The accounting department is located ------- the third floor of the main building.|on;in;at;to|前置詞|階はonを使う。on the third floor。|経理部は本館の3階にある。
+------- of the two proposals met the requirements set by the city council.|Neither;None;Nothing;No|代名詞・限定詞|two「2つ」について「どちらも～ない」はneither。noneは3つ以上に使う。|2つの提案のどちらも、市議会が定めた条件を満たさなかった。
+Customers can return any item within thirty days, ------- they have the original receipt.|provided that;in case of;regardless of;as well as|接続詞と前置詞|後ろに文が続き、「～という条件で」の意味になるprovided thatが入る。in case ofとregardless ofは後ろに名詞が来る。|元のレシートがあれば、お客様は30日以内にどの商品でも返品できる。
+The museum has seen a significant ------- in visitors since the new wing opened.|increase;increasing;increasingly;increased|品詞|冠詞a＋形容詞significantの後なので名詞が入る。|新館が開いて以来、その美術館では来館者が大きく増えている。
+Ms. Novak has been working at the Prague office ------- 2019.|since;for;during;from|前置詞|現在完了進行形と「起点の年」の組み合わせなのでsince。forは後ろに期間が来る。|ノバクさんは2019年からプラハの事務所で働いている。
+The manager asked that all expense reports ------- by the end of the week.|be submitted;are submitting;submitted;have submitted|動詞の形|ask that～「～するよう求める」の節では動詞が原形になる。報告書は提出される側なので受け身のbe submitted。|部長は、すべての経費報告書を今週末までに提出するよう求めた。
+Our technicians are available ------- the clock to assist with urgent problems.|around;over;through;beside|語彙（決まった言い方）|around the clockで「24時間休みなく」。|当社の技術者は、緊急の問題に対応するため24時間待機している。
+The seminar was so ------- that many participants asked for the slides afterward.|informative;informed;information;inform|品詞|wasの後でseminarの性質を説明する形容詞が入る。informedは「情報を持っている、詳しい」で主に人に使う。|セミナーはとても有益だったので、多くの参加者が後で資料を求めた。
+Ms. Kim prefers to write the monthly newsletter -------.|herself;her;hers;she|代名詞|「自分で」と主語を強調する再帰代名詞が入る。writeの目的語はすでにある。|キムさんは月刊の社内報を自分で書くほうを好む。
+Tickets purchased in advance are ------- less expensive than those sold at the door.|considerably;considerable;considerate;consideration|品詞|比較級less expensiveを修飾する副詞が入る。considerateは「思いやりのある」。|前売り券は、当日券よりかなり安い。
+The board of directors approved the merger after ------- the financial reports.|examining;examined;examination;examine|動詞の形|前置詞afterの後で、しかも目的語the financial reportsを取るので動名詞が入る。名詞examinationは直後に目的語を取れない。|取締役会は、財務報告書を調べた後で合併を承認した。
+Passengers are reminded to keep their boarding passes ------- at all times.|accessible;access;accessibly;accesses|品詞|keep＋目的語＋形容詞で「～を…の状態に保つ」。|乗客の皆様は、搭乗券をいつでも取り出せるようにしておいてください。
+The library will remain closed ------- the renovation work is completed.|until;by;within;during|接続詞と前置詞|後ろに文が続くので接続詞until。by、within、duringは前置詞。|改装工事が終わるまで、図書館は閉まったままだ。
+Applicants must have at least five years of ------- in project management.|experience;experiment;expectation;expense|語彙|five years of experienceで「5年の経験」。ほかは形が似たひっかけで、experimentは「実験」、expectationは「期待」、expenseは「費用」。|応募者は、プロジェクト管理の経験が少なくとも5年必要だ。
+The restaurant is known for ------- fresh seafood and friendly staff.|its;it;it's;itself|代名詞|名詞句fresh seafoodの前なので所有格itsが入る。it'sはit isの短縮形。|そのレストランは、新鮮な魚介と親しみやすい店員で知られている。
+Had the shipment arrived on time, we ------- the display before the store opened.|would have finished;will finish;had finished;finish|動詞の形|If the shipment had arrivedのifを省いて倒置した形。過去の事実に反する仮定なのでwould have＋過去分詞。|荷物が時間どおりに届いていたら、開店前に陳列を終えていただろう。
+The ------- of the new bridge is expected to reduce traffic in the downtown area.|completion;complete;completely;completed|品詞|The ------- ofの形なので名詞が入る。|新しい橋の完成により、中心街の交通量が減ると見込まれている。
+Mr. Hassan ------- his presentation when the projector stopped working.|was giving;gives;has given;will give|動詞の形|projectorが止まった過去の時点で進行中だったので過去進行形。|プロジェクターが止まったとき、ハッサンさんは発表の最中だった。
+Our store offers a wide ------- of office furniture at reasonable prices.|selection;select;selective;selecting|品詞|a wide ------- ofの形なので名詞。a wide selection ofで「幅広い品ぞろえの」。|当店では、幅広い種類のオフィス家具を手ごろな価格で取りそろえている。
+The factory tour begins ------- at 10:00 A.M., so please arrive a few minutes early.|promptly;recently;previously;formerly|語彙（副詞）|promptly at＋時刻で「～時ちょうどに」。ほかの3つは過去のことに使う。|工場見学は午前10時ちょうどに始まるので、数分早めに来てください。
+------- you have any questions about your order, please contact our customer service team.|Should;Would;Could;Might|動詞の形|If you should have～のifを省いた倒置。Should you have～「万一～があれば」は、案内文の決まった形。|ご注文について質問がございましたら、お客様サービス係までご連絡ください。
+The two companies have reached an ------- on the terms of the partnership.|agreement;agree;agreeable;agreeably|品詞|冠詞anの後で、reachedの目的語になる名詞が入る。reach an agreementで「合意に達する」。|2社は提携の条件について合意に達した。
+Workers must wear protective helmets ------- on the construction site.|while;during;despite;among|接続詞と前置詞|while (they are) on the construction siteの省略形。duringは後ろに「期間を表す名詞」が必要。|作業員は建設現場にいる間、保護用ヘルメットを着けなければならない。
+The annual report includes a ------- summary of the company's achievements.|brief;briefly;brevity;briefing|品詞|名詞summaryを修飾する形容詞が入る。|年次報告書には、会社の業績の短いまとめが含まれている。
+Because of the holiday, orders placed this week may take longer ------- usual to arrive.|than;as;from;to|比較|比較級longerに対応するのはthan。than usualで「いつもより」。|祝日のため、今週のご注文は到着までにいつもより時間がかかる場合がある。
+Ms. Grant has decided to ------- the position of regional director.|accept;except;expect;access|語彙|「職を引き受ける」なのでaccept。exceptは「～を除いて」。|グラントさんは地域責任者の職を引き受けることに決めた。
+The instructions were written ------- that even beginners could follow them.|so clearly;clear;clearer;clarity|品詞|writtenを修飾する副詞で、so ～ that …「とても～なので…」の形を作る。|説明書はとても分かりやすく書かれていたので、初心者でも理解できた。
+Each of the conference rooms ------- equipped with a large monitor.|is;are;have;being|動詞の形|主語はEach「それぞれ」なので単数扱い。直前のroomsにつられてareにしない。|どの会議室にも大型モニターが備わっている。
+The bank will notify customers ------- any changes to its service fees.|of;to;with;at|前置詞|notify A of Bで「AにBを知らせる」。|銀行は手数料の変更を顧客に知らせる。
+Mr. Lopez, ------- joined the firm last spring, has already been promoted.|who;that;which;he|関係詞|コンマの後で補足説明をする関係代名詞。先行詞は人なのでwho。thatはコンマの後では使えない。|去年の春に入社したロペスさんは、もう昇進している。
+Fuel-efficient vehicles have become ------- popular among young drivers.|increasingly;increase;increased;increasing|品詞|形容詞popularを修飾する副詞が入る。increasingly popularで「ますます人気のある」。|燃費のよい車は、若い運転者の間でますます人気になっている。
+The deadline for applications has been ------- to March 31.|extended;expanded;exceeded;excluded|語彙|「期限を延ばす」はextend。expandは規模や範囲を広げるときに使う。|応募の締め切りは3月31日まで延長された。
+------- submitting the form, please check that all the information is correct.|Before;Although;Unless;Whether|接続詞と前置詞|直後が動名詞submittingなので、前置詞として使えるBefore。「提出する前に」。|用紙を提出する前に、すべての情報が正しいか確認してください。
+The hiring committee was impressed ------- the candidate's knowledge of the industry.|by;to;for;of|前置詞|be impressed byで「～に感心する」。|採用委員会は、その候補者の業界知識に感心した。
+Only employees with proper ------- may enter the records room.|authorization;authorize;authorized;authorizing|品詞|形容詞properの後なので名詞が入る。|適切な許可を持つ従業員だけが、記録保管室に入ることができる。
+The train to the airport runs every fifteen minutes, ------- makes it very convenient for travelers.|which;that;what;it|関係詞|コンマの前の内容全体を受けるのはwhich。itだと2つの文が接続詞なしでつながってしまう。|空港行きの電車は15分おきに走っており、旅行者にとってとても便利だ。
+Our goal is to respond to all customer inquiries ------- 24 hours.|within;until;since;between|前置詞|「24時間以内に」はwithin。|私たちの目標は、お客様からの問い合わせすべてに24時間以内に答えることだ。
+The survey results will help us ------- which features customers value most.|determine;determined;determining;determination|動詞の形|help＋人＋動詞の原形で「人が～するのに役立つ」。|調査結果は、顧客がどの機能を最も重視しているかを見極めるのに役立つ。
+The old warehouse ------- into a modern art gallery last year.|was converted;converted to;has converted;is converting|動詞の形|倉庫は「改装される」側なので受け身。last yearがあるので過去形。converted toだと直後のintoと重なる。|その古い倉庫は昨年、現代的な画廊に改装された。
+Ms. Ito is one of the most ------- designers in our department.|creative;creatively;creation;create|品詞|the most ------- designersの形なので、名詞designersを修飾する形容詞が入る。|伊藤さんは、私たちの部署で最も創造力のあるデザイナーの一人だ。
+All staff members are ------- to complete the online training by June 15.|required;requested of;requiring;requirement|動詞の形|be required to doで「～しなければならない」。|職員は全員、6月15日までにオンライン研修を終えなければならない。
+The new policy applies to full-time and part-time employees -------.|alike;like;likely;likewise of|語彙（副詞）|A and B alikeで「AもBも同様に」。文の最後に置ける。|新しい方針は、正社員にもパートの従業員にも同じように適用される。
+The caterer will need to know the ------- number of guests by tomorrow.|exact;exactly;exactness;exacting|品詞|名詞numberを修飾する形容詞。exactingは「要求の厳しい」で意味が合わない。|仕出し業者は、明日までに正確な招待客の数を知る必要がある。
+------- the project was completed ahead of schedule, it exceeded the original budget.|Although;Despite;Because of;However|接続詞と前置詞|後ろに文が続き、前後が対立しているのでalthough。howeverは接続詞ではなく副詞。|プロジェクトは予定より早く終わったが、当初の予算を超えた。
+The shop on Elm Street sells clothing ------- for children under ten.|specifically;specific;specify;specification|品詞|「10歳未満の子ども専用に」と、for以下を修飾する副詞が入る。|エルム通りの店は、10歳未満の子ども向けの服を専門に売っている。
+Mr. Chen suggested ------- the meeting until everyone had read the proposal.|delaying;to delay;delay to;delayed|動詞の形|suggestは動名詞を目的語に取る。to不定詞は取れない。|陳さんは、全員が提案書を読むまで会議を延ばすことを提案した。
+The price of the package includes breakfast, lunch, ------- dinner.|and;but;nor;so|接続詞と前置詞|3つのものを並べるA, B, and C。|このパックの料金には、朝食、昼食、夕食が含まれている。
+Please store these products in a cool, dry place ------- direct sunlight.|away from;instead;because of;next|前置詞|away fromで「～から離して」。|これらの製品は、直射日光を避けて、涼しく乾いた場所に保管してください。
+The number of online orders ------- doubled in the past six months.|has;have;are;were|動詞の形|主語はThe number「数」なので単数扱い。past six monthsがあるので現在完了。|オンライン注文の数は、この6か月で2倍になった。
+Dr. Singh is widely ------- as an expert in renewable energy.|recognized;recognizing;recognition;recognize|動詞の形|be recognized as～で「～として認められている」という受け身。|シン博士は、再生可能エネルギーの専門家として広く認められている。
+The shipment was delayed, but ------- it arrived in good condition.|fortunately;fortunate;fortune;fortunes|品詞|文全体を修飾する副詞が入る。|荷物は遅れたが、幸い良い状態で届いた。
+We are looking forward to ------- you at the opening ceremony.|seeing;see;seen;saw|動詞の形|look forward toのtoは前置詞なので、後ろは動名詞。|開会式でお会いできるのを楽しみにしております。
+Neither the manager nor her assistants ------- aware of the schedule change.|were;was;is;has|動詞の形|neither A nor Bでは、動詞をBに合わせる。assistantsは複数なのでwere。|部長も助手たちも、日程の変更に気づいていなかった。
+The team worked late in order to ------- the deadline.|meet;reach to;arrive;catch|語彙（決まった言い方）|meet the deadlineで「締め切りに間に合わせる」。|チームは締め切りに間に合わせるために遅くまで働いた。
+A copy of the itinerary will be sent to you ------- your reservation has been confirmed.|once;soon;then;upon|接続詞と前置詞|後ろに文が続くので接続詞once「いったん～したら」。uponは前置詞で、soonとthenは副詞。|ご予約が確認され次第、旅程表をお送りします。
+The consultant gave several ------- suggestions for improving efficiency.|practical;practically;practice;practices|品詞|名詞suggestionsを修飾する形容詞が入る。|コンサルタントは、効率を上げるための実用的な提案をいくつか出した。
+The museum is ------- walking distance of the central station.|within;between;inside of it;along|前置詞|within walking distance ofで「～から歩いて行ける距離に」。|その美術館は中央駅から歩いて行ける距離にある。
+Employees are encouraged to share ideas ------- could improve the workplace.|that;who;what;whose|関係詞|先行詞ideasは物で、後ろの動詞の主語になるのでthat。whatは先行詞を取らない。|従業員は、職場を良くできそうな考えを共有するよう勧められている。
+The factory has ------- its energy use by 20 percent.|reduced;declined;fallen;dropped off|語彙|目的語its energy useを取れる他動詞はreduce。declineとfallは「減る」という自動詞。|その工場はエネルギー使用量を20パーセント減らした。
+The speaker's remarks were ------- to the topic of the conference.|relevant;relevantly;relevance;relevancies|品詞|be relevant toで「～に関係がある」。wereの後なので形容詞。|講演者の発言は会議の主題に関係するものだった。
+If the printer stops working again, we ------- it with a new model.|will replace;replaced;had replaced;replacing|動詞の形|if節が現在形で、これから起こりうることを述べているので、主節はwill＋原形。|プリンターがまた動かなくなったら、新しい機種に取り替える。
+------- employee is expected to follow the dress code.|Every;All;Most;Some of|代名詞・限定詞|employeeが単数なのでevery。allとmostの後は複数形になる。|どの従業員も服装の規定に従うことになっている。
+The company's profits rose sharply, ------- due to strong overseas sales.|largely;large;larger;largest|品詞|due to以下を修飾する副詞。largely due toで「主に～のおかげで」。|主に海外での好調な売上のおかげで、その会社の利益は急増した。
+The new employees were given a tour of the building, ------- by a short orientation.|followed;following;follows;follow|動詞の形|A, followed by Bで「Aの後にBが続く」。|新入社員は建物を案内され、その後に短い説明会があった。
+Ms. Rossi will be out of the office next week, so please direct any questions to ------- assistant.|her;hers;she;herself|代名詞|名詞assistantの前なので所有格。|ロッシさんは来週不在ですので、ご質問は彼女の助手にお願いします。
+The restaurant has received ------- reviews from several food critics.|favorable;favorite;favor;favorably|品詞|名詞reviewsを修飾する形容詞で「好意的な」。favoriteは「お気に入りの」で意味が合わない。|そのレストランは、数人の料理評論家から好意的な評価を受けている。
+We apologize for any ------- caused by the temporary closure of the parking lot.|inconvenience;inconvenient;inconveniently;convenient|品詞|anyの後で、後ろからcaused byに修飾される名詞が入る。|駐車場の一時閉鎖によるご不便をおわびします。
+The software update is ------- to all registered users at no extra cost.|available;capable;possible of;valuable for|語彙|be available toで「～が利用できる」。|ソフトウェアの更新版は、登録者全員が追加料金なしで利用できる。
+Mr. Park drove to the client's office ------- taking the train.|instead of;in spite;as a result;even though|接続詞と前置詞|後ろが動名詞なので前置詞の働きをするinstead of「～する代わりに」。even thoughの後には文が来る。|パクさんは電車に乗る代わりに、車で取引先の事務所へ行った。
+The results of the experiment were ------- than the researchers had expected.|more impressive;most impressive;impressive;impressively|比較|後ろにthanがあるので比較級。|実験の結果は、研究者たちが予想していたよりも見事だった。
+The editor asked the writer to ------- the article to 500 words.|shorten;short;shortly;shortage|品詞|asked the writer to＋動詞の原形。shortenは「短くする」という動詞。|編集者は筆者に、記事を500語に縮めるよう頼んだ。
+By the time the guests arrived, the staff ------- setting up the banquet hall.|had finished;has finished;finishes;will finish|動詞の形|客が着いた過去の時点より前に終わっていたので過去完了。|招待客が到着したときには、スタッフは宴会場の準備を終えていた。
+The apartment is close to public transportation and has a ------- view of the river.|spectacular;spectacle;spectacularly;spectator|品詞|名詞viewを修飾する形容詞が入る。|そのアパートは公共交通機関に近く、川のすばらしい眺めがある。
+Please keep this receipt ------- proof of purchase.|as;by;of;at|前置詞|「購入の証明として」なので、役割を表すas。|このレシートは購入の証明として保管してください。
+The director ------- that the company would open a branch in Osaka.|announced;told;informed;notified|語彙|後ろに直接that節を取れるのはannounce。tell、inform、notifyは「人」を先に置く必要がある。|取締役は、会社が大阪に支店を開くと発表した。
+A ------- of the survey was that most customers prefer paperless billing.|finding;found;find;founder|品詞|冠詞Aの後の名詞で「調査で分かったこと」。founderは「創設者」。|調査で分かったことの一つは、ほとんどの顧客が紙を使わない請求を好むことだった。
+Visitors may not take photographs ------- the exhibition hall.|inside;into;onto;toward|前置詞|「展示室の中で」という場所を表すinside。intoとontoは動きを表す。|来館者は展示室の中で写真を撮ってはいけない。
+The engineers are trying to find out ------- the machine stopped suddenly.|why;what;who;which|関係詞・疑問詞|後ろに「主語＋動詞」がそろった文が続くので、理由を表すwhy。whatやwhoの後は、主語か目的語が欠けた文になる。|技術者たちは、なぜ機械が突然止まったのかを突き止めようとしている。
+Ms. Petrov's flight was canceled, so she had no choice ------- to reschedule the meeting.|but;and;or;as|語彙（決まった言い方）|have no choice but to doで「～するしかない」。|ペトロフさんの便が欠航になったので、会議の日程を変えるしかなかった。
+The store will be open later than usual ------- the holiday season.|during;while;when;among|接続詞と前置詞|後ろが名詞the holiday seasonなので前置詞during。whileとwhenは接続詞。|休暇シーズンの間、店はいつもより遅くまで営業する。
+The committee members discussed the issue ------- before making a decision.|thoroughly;thorough;thoroughness;more thorough|品詞|動詞discussedを修飾する副詞が入る。|委員たちは決定を下す前に、その問題を徹底的に話し合った。
+The warranty ------- damage caused by improper use.|does not cover;is not covered;not covering;have not covered|動詞の形|主語the warrantyは単数で、damageを目的語に取る能動態。|この保証は、誤った使い方による損傷には適用されない。
+Sunrise Bakery is looking for a delivery driver with a ------- driver's license.|valid;validity;validate;validly|品詞|名詞句driver's licenseを修飾する形容詞。「有効な」。|サンライズ・ベーカリーは、有効な運転免許を持つ配達員を探している。
+The city has invested heavily ------- public transportation over the last decade.|in;on;for;to|前置詞|invest inで「～に投資する」。|その市は過去10年間、公共交通機関に多額の投資をしてきた。
+------- who wish to leave early should speak to their supervisors.|Those;They;Them;That|代名詞・限定詞|those whoで「～する人々」。|早退したい人は、上司に話してください。
+The new recruits will work under the ------- of an experienced engineer.|supervision;supervise;supervisor;supervised|品詞|under the supervision ofで「～の監督のもとで」。supervisorは人を表すので合わない。|新入社員は、経験豊かな技術者の監督のもとで働く。
+The hotel's fitness center is ------- for maintenance every Monday morning.|closed;closing to;closure;closely|品詞|be closed for maintenanceで「点検のため閉まっている」。毎週の決まった状態を表す。|そのホテルのジムは、毎週月曜の午前中、点検のため閉まっている。
+Mr. Dubois speaks three languages, ------- French, English, and Arabic.|namely;nearly;namesake;name|語彙（副詞）|namelyは「すなわち」。具体的な中身を並べるときに使う。|デュボアさんは3つの言語、すなわちフランス語、英語、アラビア語を話す。
+The cost of repairs was ------- higher than the original estimate.|slightly;slight;slighted;slightest|品詞|比較級higherを修飾する副詞。「わずかに」。|修理費は当初の見積もりよりわずかに高かった。
+The package must be delivered to the client ------- noon tomorrow.|by;until;in;on|前置詞|「正午までに届ける」という期限なのでby。untilは「～までずっと」と続く動作に使う。|その荷物は、明日の正午までに取引先へ届けなければならない。
+The company offers training programs to help employees ------- new skills.|acquire;inquire;require;acquit|語彙|acquire new skillsで「新しい技能を身につける」。inquireは「尋ねる」、requireは「必要とする」。|その会社は、従業員が新しい技能を身につけられるよう研修を提供している。
+No one in the office knew ------- had left the package at the front desk.|who;whom;whose;whoever of|関係詞・疑問詞|had leftの主語になる疑問詞なのでwho。|誰が受付に荷物を置いていったのか、事務所の誰も知らなかった。
+The assembly instructions are ------- in six languages.|printed;printing;print;prints|動詞の形|説明書は「印刷される」側なので受け身。|組み立て説明書は6か国語で印刷されている。
+Our new coffee machine is ------- efficient as the old one but uses less water.|as;so;more;than|比較|後ろのasと組になるas ～ as …「…と同じくらい～」。|新しいコーヒーメーカーは古いものと同じくらい効率がよく、使う水は少ない。
+Ms. Wilson has worked in both sales ------- marketing during her career.|and;or;nor;but|接続詞と前置詞|both A and Bで「AとBの両方」。|ウィルソンさんはこれまで、営業とマーケティングの両方で働いてきた。
+The presentation lasted ------- two hours, longer than anyone had expected.|nearly;near;nearby;nearest|語彙（副詞）|数量two hoursを修飾する副詞で「ほぼ」。nearbyは「近くの、近くで」。|発表はほぼ2時間続き、誰の予想よりも長かった。
+Please make sure that the door is locked ------- you leave the office.|when;whose;despite;during|接続詞と前置詞|後ろに文が続くので接続詞when。despiteとduringは前置詞。|事務所を出るときは、ドアに鍵がかかっていることを確かめてください。
+The factory's main ------- is to improve the quality of its products.|objective;objection;objectively;object to|語彙|「主な目標」なのでobjective。objectionは「反対」。|その工場の主な目標は、製品の品質を高めることだ。
+------- in 1985, the company now has offices in twelve countries.|Founded;Founding;Found;To found|動詞の形|主語the companyは「設立される」側なので過去分詞の分詞構文。foundの過去分詞はfounded。|1985年に設立されたその会社は、現在12か国に事務所がある。
+The clerk apologized for ------- the wrong size shirt.|having sent;have sent;sent;to send|動詞の形|前置詞forの後なので動名詞。having sentは「送ってしまったこと」と、謝った時より前のことを表す。|店員は、違うサイズのシャツを送ったことを謝った。
+The road will be closed to traffic ------- further notice.|until;by;at;with|語彙（決まった言い方）|until further noticeで「追って知らせがあるまで」。|追って知らせがあるまで、その道路は通行止めになる。
+The firm hired two ------- accountants to prepare for the busy tax season.|additional;addition;additionally;add|品詞|名詞accountantsを修飾する形容詞。「追加の」。|その会社は、忙しい税務の時期に備えて会計士を2人追加で雇った。
+The sales representative explained the product's features ------- answered several questions.|and;although;or else;because|接続詞と前置詞|explainedとansweredという2つの動詞を並べるのでand。|営業担当者は製品の特徴を説明し、いくつかの質問に答えた。
+The fitness class is popular, so early registration is strongly -------.|recommended;recommending;recommendation;recommend|動詞の形|登録は「勧められる」側なので受け身。|そのフィットネス教室は人気があるので、早めの登録を強くお勧めします。
+The manager will choose ------- candidate has the strongest communication skills.|whichever;however;whenever;wherever|関係詞・疑問詞|名詞candidateの前に置いて「どちらの候補者でも～する方」を表すのはwhichever。|部長は、最も意思疎通の力が高い候補者を選ぶ。
+Regular maintenance will ------- that the equipment operates safely.|ensure;enclose;endure;enroll|語彙|ensure that～で「～を確実にする」。encloseは「同封する」、endureは「耐える」、enrollは「登録する」。|定期的な点検により、設備が安全に動くことが確実になる。
+The number of applicants was far ------- than in previous years.|greater;great;greatest;greatly|比較|後ろにthanがあるので比較級。farは比較級を強める。|応募者の数は、これまでの年よりはるかに多かった。
+Guests are asked to refrain ------- using mobile phones during the performance.|from;to;of;against|前置詞|refrain from doingで「～するのを控える」。|お客様には、公演中の携帯電話の使用をお控えいただくようお願いしています。
+The design of the building reflects the architect's ------- for natural light.|preference;prefer;preferable;preferably|品詞|所有格architect'sの後なので名詞。preference forで「～への好み」。|その建物の設計には、自然光を好む建築家の考えが表れている。
+Ms. Yamada's train ------- at 6:30 tomorrow morning, so she has requested an early checkout.|departs;departed;departing;has departed|動詞の形|時刻表などで決まった予定は、未来のことでも現在形で表せる。|山田さんの電車は明日の朝6時30分に出るので、彼女は早めのチェックアウトを頼んだ。
+We will send a replacement part free of -------.|charge;price;fare;pay|語彙（決まった言い方）|free of chargeで「無料で」。|交換用の部品を無料でお送りします。
+The committee has not ------- decided where to hold next year's conference.|yet;already;still;soon|語彙（副詞）|has not yet＋過去分詞で「まだ～していない」。stillならhasの前に置き、still has not decidedとなる。|委員会は、来年の会議をどこで開くかまだ決めていない。
+The candidate answered every question -------, which impressed the interviewers.|confidently;confident;confidence;confide|品詞|動詞answeredを修飾する副詞が入る。|その候補者はどの質問にも自信を持って答え、面接官に好印象を与えた。
+The company will reimburse employees ------- travel expenses related to training.|for;of;to;at|前置詞|reimburse A for Bで「AにBの費用を払い戻す」。|会社は、研修にかかった交通費を従業員に払い戻す。
+Mr. Banda is the employee ------- proposal was selected by the committee.|whose;who;whom;which|関係詞|「その人の提案」という所有の関係なのでwhose。|バンダさんは、委員会に提案が選ばれた従業員だ。
+All of the furniture in the lobby ------- last weekend.|was replaced;were replaced;replaced;is replacing|動詞の形|furnitureは数えられない名詞なので単数扱い。家具は「取り替えられる」側なので受け身。|ロビーの家具はすべて、先週末に取り替えられた。
+The new regulations are ------- to affect small businesses the most.|likely;like;alike;probably|語彙|be likely to doで「～しそうだ」。probablyは後ろにto doを続けられない。|新しい規制は、小さな会社に最も影響しそうだ。
+Please fill out the form ------- return it to the human resources department.|and;nor;but for;so that|接続詞と前置詞|fill outとreturnという2つの命令文をつなぐand。|用紙に記入し、人事部に返してください。
+The conference was well organized, and the speakers were ------- prepared.|equally;equal;equality;equals|品詞|過去分詞preparedを修飾する副詞。「同じくらい」。|会議は運営がよく、講演者たちも同じように準備ができていた。
+Our customers expect products that are both affordable and -------.|reliable;rely;reliably;reliance|品詞|both A and Bで形容詞affordableと並ぶので形容詞。|私たちの顧客は、手ごろで信頼できる製品を求めている。
+The supervisor had the technician ------- the air conditioner.|repair;to repair;repaired;repairs|動詞の形|have＋人＋動詞の原形で「人に～してもらう」。|監督者は技術者にエアコンを修理してもらった。
+The hotel is fully booked; -------, we can recommend another one nearby.|however;although;despite;whereas|接続詞と前置詞|セミコロンの後で、コンマの前に置ける副詞はhowever。althoughとwhereasは接続詞、despiteは前置詞。|当ホテルは満室ですが、近くの別のホテルをご案内できます。
+The kitchen staff ------- new menu items since the beginning of the year.|has been testing;tests;is testing;tested|動詞の形|since「～から」があるので、過去から今まで続く動作を表す現在完了進行形。|厨房のスタッフは、年の初めから新しい料理を試している。
+Please speak ------- to the receptionist if you need a parking permit.|directly;direct to;direction;directing|品詞|動詞speakを修飾する副詞が入る。|駐車許可証が必要な場合は、受付に直接お話しください。
+The documents were placed in a secure cabinet so that no one ------- them without permission.|could access;access;accessing;to access|動詞の形|so that＋主語＋助動詞＋動詞で「～が…できるように」。全体が過去なのでcouldになる。|許可なく誰も見られないように、書類は鍵のかかる棚に入れられた。

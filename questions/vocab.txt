@@ -1,0 +1,141 @@
+# 単語|品詞（v動詞 n名詞 a形容詞 d副詞）|意味|例文|訳　（誤答は同じ品詞のほかの語の意味から build.mjs が選ぶ。行は追加だけにする）
+postpone|v|延期する|They decided to postpone the meeting until Friday.|会議を金曜日まで延期することにした。
+invoice|n|請求書|Please send the invoice to our accounting office.|請求書は当社の経理部にお送りください。
+eligible|a|資格がある|Full-time employees are eligible for paid leave.|正社員には有給休暇を取る資格がある。
+approximately|d|およそ|The flight takes approximately two hours.|飛行時間はおよそ2時間だ。
+implement|v|実行に移す|The company will implement the new policy in April.|会社は新しい方針を4月に実行に移す。
+shipment|n|発送品|The shipment arrived a day late.|発送品は1日遅れで届いた。
+mandatory|a|義務の|Attendance at the safety training is mandatory.|安全研修への出席は義務だ。
+temporarily|d|一時的に|The elevator is temporarily out of service.|エレベーターは一時的に使えない。
+reimburse|v|（費用を）払い戻す|We will reimburse you for your travel costs.|交通費を払い戻します。
+candidate|n|候補者|We interviewed three candidates for the job.|その職の候補者3人を面接した。
+renovate|v|改装する|The hotel plans to renovate its lobby this winter.|そのホテルはこの冬、ロビーを改装する予定だ。
+warranty|n|保証|The computer comes with a two-year warranty.|そのパソコンには2年間の保証が付いている。
+adjacent|a|隣接した|The parking lot is adjacent to the office building.|駐車場はオフィスビルに隣接している。
+allocate|v|割り当てる|The manager will allocate more funds to advertising.|部長は広告にもっと多くの資金を割り当てる。
+venue|n|開催場所|The venue for the conference has been changed.|会議の開催場所が変更された。
+complimentary|a|無料の|Guests receive a complimentary breakfast.|宿泊客は無料の朝食を受けられる。
+accordingly|d|それに応じて|The schedule changed, so we adjusted our plans accordingly.|予定が変わったので、それに応じて計画を調整した。
+inspect|v|点検する|Workers inspect the machines every morning.|作業員は毎朝、機械を点検する。
+inventory|n|在庫|The store checks its inventory once a month.|その店は月に1度、在庫を確認する。
+fragile|a|壊れやすい|Please handle these fragile items with care.|これらの壊れやすい品物は丁寧に扱ってください。
+resign|v|辞職する|The director will resign at the end of the year.|取締役は年末に辞職する。
+itinerary|n|旅程|Your itinerary includes two nights in Paris.|あなたの旅程にはパリでの2泊が含まれている。
+prior|a|事前の|No prior experience is necessary.|事前の経験は必要ない。
+negotiate|v|交渉する|They met to negotiate the price of the contract.|彼らは契約の価格を交渉するために会った。
+merger|n|合併|The merger of the two banks was announced today.|2つの銀行の合併が今日発表された。
+durable|a|丈夫な|This suitcase is light but durable.|このスーツケースは軽いが丈夫だ。
+exclusively|d|～だけに限って|This lounge is exclusively for members.|このラウンジは会員だけに限って利用できる。
+submit|v|提出する|Please submit your report by noon.|正午までに報告書を提出してください。
+agenda|n|議題|The first item on the agenda is the budget.|最初の議題は予算だ。
+tentative|a|仮の|This is only a tentative schedule.|これは仮の日程にすぎない。
+relocate|v|移転する|Our head office will relocate to Nagoya.|当社の本社は名古屋に移転する。
+proceeds|n|収益金|All proceeds from the sale will go to the hospital.|販売の収益金はすべて病院に寄付される。
+adequate|a|十分な|We need adequate time to prepare.|準備するのに十分な時間が必要だ。
+retain|v|保持する|The company works hard to retain skilled employees.|その会社は優秀な従業員をつなぎとめようと努めている。
+vendor|n|納入業者|We buy office supplies from a local vendor.|事務用品は地元の納入業者から買っている。
+vacant|a|空いている|The office on the second floor is vacant.|2階の事務所は空いている。
+subsequently|d|その後|He joined as a clerk and subsequently became manager.|彼は事務員として入社し、その後部長になった。
+distribute|v|配る|Staff will distribute the handouts at the entrance.|スタッフが入口で資料を配る。
+deficit|n|赤字|The city is facing a large budget deficit.|その市は大きな財政赤字に直面している。
+confidential|a|機密の|These files are confidential.|これらのファイルは機密だ。
+accommodate|v|収容する|The hall can accommodate 500 people.|そのホールは500人を収容できる。
+appliance|n|電化製品|The store sells kitchen appliances.|その店は台所用の電化製品を売っている。
+outstanding|a|未払いの|Please pay the outstanding balance by May 1.|未払いの残高を5月1日までにお支払いください。
+cooperate|v|協力する|The two departments cooperate on many projects.|2つの部署は多くの企画で協力している。
+estimate|n|見積もり|We asked the builder for an estimate.|建設業者に見積もりを頼んだ。
+obsolete|a|時代遅れの|The old equipment is now obsolete.|その古い機器は今では時代遅れだ。
+occasionally|d|時々|The train is occasionally late in winter.|その電車は冬に時々遅れる。
+enclose|v|同封する|I enclose a copy of my resume.|履歴書の写しを同封します。
+revenue|n|収入|Advertising is the site's main source of revenue.|広告がそのサイトの主な収入源だ。
+consecutive|a|連続した|Sales rose for three consecutive months.|売上は3か月連続で伸びた。
+terminate|v|終了させる|Either side may terminate the contract.|どちら側も契約を終了させることができる。
+applicant|n|応募者|Each applicant must fill out this form.|応募者は各自この用紙に記入しなければならない。
+efficient|a|効率のよい|The new system is more efficient.|新しい仕組みのほうが効率がよい。
+recruit|v|（人材を）採用する|We need to recruit more engineers this year.|今年はもっと技術者を採用する必要がある。
+premises|n|敷地、構内|Smoking is not allowed on the premises.|構内での喫煙は禁止されている。
+preliminary|a|予備の|The preliminary results look good.|予備的な結果は良さそうだ。
+simultaneously|d|同時に|The film opened simultaneously in ten countries.|その映画は10か国で同時に公開された。
+verify|v|正しいか確かめる|Please verify your address before ordering.|注文の前に、住所が正しいか確かめてください。
+refund|n|返金|Customers can get a full refund within ten days.|お客様は10日以内なら全額の返金を受けられる。
+substantial|a|かなりの|The project requires a substantial amount of money.|その計画にはかなりの額のお金が必要だ。
+supervise|v|監督する|Ms. Reed will supervise the new staff.|リードさんが新しいスタッフを監督する。
+attendee|n|出席者|Every attendee will receive a name tag.|出席者全員が名札を受け取る。
+lucrative|a|もうかる|The company signed a lucrative contract.|その会社はもうかる契約を結んだ。
+assemble|v|組み立てる|It takes an hour to assemble the desk.|その机を組み立てるのに1時間かかる。
+subscription|n|定期購読|My subscription to the magazine ends in June.|その雑誌の定期購読は6月に終わる。
+valid|a|有効な|This ticket is valid for one month.|この切符は1か月間有効だ。
+gradually|d|徐々に|The economy is gradually improving.|経済は徐々に良くなっている。
+waive|v|（手数料などを）免除する|The bank will waive the fee for students.|その銀行は学生の手数料を免除する。
+headquarters|n|本社|The headquarters is in Seoul.|本社はソウルにある。
+skeptical|a|懐疑的な|Investors are skeptical about the plan.|投資家たちはその計画に懐疑的だ。
+anticipate|v|予想する|We anticipate strong sales this summer.|この夏は好調な売上を予想している。
+expertise|n|専門知識|She has expertise in tax law.|彼女には税法の専門知識がある。
+versatile|a|用途の広い|This versatile tool can cut wood and metal.|この用途の広い道具は木も金属も切れる。
+dispose|v|（～ofで）処分する|Please dispose of old batteries properly.|古い電池は正しく処分してください。
+shortage|n|不足|The factory closed because of a parts shortage.|工場は部品の不足で閉まった。
+punctual|a|時間を守る|He is always punctual for meetings.|彼はいつも会議の時間を守る。
+nevertheless|d|それにもかかわらず|It was raining; nevertheless, the event went ahead.|雨だったが、それにもかかわらず行事は行われた。
+commend|v|ほめる|The president commended the team for its hard work.|社長はチームの努力をほめた。
+pedestrian|n|歩行者|The bridge is for pedestrians only.|その橋は歩行者専用だ。
+comprehensive|a|包括的な|The guide gives a comprehensive list of hotels.|その案内書にはホテルの網羅的な一覧が載っている。
+coordinate|v|調整する|She will coordinate the travel plans of all the teams.|彼女が全チームの出張計画を調整する。
+tenant|n|賃借人|The tenant must pay rent by the first of the month.|賃借人は毎月1日までに家賃を払わなければならない。
+reluctant|a|気が進まない|He was reluctant to change the design.|彼は設計を変えるのに気が進まなかった。
+exceed|v|超える|The cost must not exceed 1,000 dollars.|費用は1,000ドルを超えてはならない。
+brochure|n|パンフレット|The brochure describes our tours.|そのパンフレットには当社の旅行が紹介されている。
+adverse|a|不利な、悪い|The flight was canceled due to adverse weather.|悪天候のため便は欠航になった。
+unanimously|d|満場一致で|The board unanimously approved the plan.|役員会は満場一致で計画を承認した。
+decline|v|断る|She had to decline the invitation.|彼女は招待を断らなければならなかった。
+ingredient|n|材料|All the ingredients are grown locally.|材料はすべて地元で育てられている。
+inclement|a|（天候が）荒れ模様の|The game was moved indoors because of inclement weather.|荒れ模様の天気のため、試合は屋内に移された。
+notify|v|通知する|We will notify you when your order is ready.|ご注文の準備ができたら通知します。
+obstacle|n|障害|Cost is the main obstacle to the plan.|費用がその計画の主な障害だ。
+affordable|a|手ごろな価格の|The area has many affordable restaurants.|その地域には手ごろな価格の店が多い。
+authorize|v|許可する|Only the manager can authorize a refund.|返金を許可できるのは店長だけだ。
+commute|n|通勤|My commute takes forty minutes.|私の通勤には40分かかる。
+accurate|a|正確な|Please make sure the figures are accurate.|数字が正確であることを確かめてください。
+initially|d|最初は|The product was initially sold only online.|その製品は最初はオンラインだけで売られていた。
+consult|v|相談する|Please consult your doctor before starting the program.|プログラムを始める前に医師に相談してください。
+fare|n|運賃|The bus fare will go up in October.|バスの運賃は10月に上がる。
+defective|a|欠陥のある|We will replace defective products for free.|欠陥のある製品は無料で交換します。
+evaluate|v|評価する|Managers evaluate their staff twice a year.|管理職は年に2回、部下を評価する。
+lease|n|賃貸借契約|The company signed a five-year lease on the office.|その会社は事務所の5年間の賃貸借契約を結んだ。
+prominent|a|著名な|A prominent architect designed the library.|著名な建築家がその図書館を設計した。
+modify|v|修正する|We had to modify the original plan.|当初の計画を修正しなければならなかった。
+questionnaire|n|アンケート|Please complete the questionnaire after your stay.|ご滞在の後、アンケートにご記入ください。
+compatible|a|互換性のある|This software is compatible with most phones.|このソフトウェアはほとんどの電話と互換性がある。
+designate|v|指定する|They will designate a room for the interviews.|彼らは面接用の部屋を指定する。
+incentive|n|奨励するもの|The bonus is an incentive for workers to sell more.|賞与は、従業員がもっと売るための動機づけだ。
+abundant|a|豊富な|The region has abundant natural resources.|その地域には豊富な天然資源がある。
+barely|d|かろうじて|We barely arrived in time for the train.|かろうじて電車に間に合った。
+proofread|v|校正する|Ask a colleague to proofread your letter.|同僚に手紙の校正を頼みなさい。
+patron|n|常連客|Library patrons can borrow up to ten books.|図書館の利用者は10冊まで借りられる。
+rigorous|a|厳格な|All products go through rigorous testing.|全製品が厳格な検査を受ける。
+outsource|v|外部に委託する|The firm decided to outsource its customer service.|その会社は顧客対応を外部に委託することにした。
+setback|n|つまずき、後退|The project suffered a setback when the funding was cut.|資金が削られ、その計画は後退した。
+spacious|a|広々とした|The apartment has a spacious kitchen.|そのアパートには広々とした台所がある。
+commence|v|始まる|Construction will commence in March.|工事は3月に始まる。
+reception|n|歓迎会|A reception will be held for the new president.|新社長の歓迎会が開かれる。
+courteous|a|礼儀正しい|The hotel staff were courteous and helpful.|ホテルの従業員は礼儀正しく親切だった。
+withdraw|v|（預金を）引き出す|You can withdraw cash at any branch.|どの支店でも現金を引き出せる。
+dividend|n|配当金|Shareholders will receive a dividend in June.|株主は6月に配当金を受け取る。
+provisional|a|暫定的な|She was given a provisional license.|彼女は暫定的な免許を与えられた。
+promptly|d|すぐに|The clerk promptly answered my question.|店員は私の質問にすぐに答えた。
+endorse|v|公に支持する|A famous chef agreed to endorse the product.|有名な料理人がその製品を推薦することに同意した。
+amenity|n|快適な設備|The hotel's amenities include a pool and a gym.|そのホテルの設備にはプールとジムがある。
+stringent|a|厳しい（規則など）|The country has stringent safety laws.|その国には厳しい安全法がある。
+compile|v|（資料を）まとめ上げる|He compiled a list of local suppliers.|彼は地元の業者の一覧をまとめた。
+surplus|n|余剰|The company sold its surplus office furniture.|その会社は余ったオフィス家具を売った。
+diverse|a|多様な|Our customers come from diverse backgrounds.|当社の顧客の背景は多様だ。
+expedite|v|早める|We will expedite your order for a small fee.|少額の料金でご注文の処理を早めます。
+precaution|n|予防策|Workers wear gloves as a precaution.|作業員は予防策として手袋をはめている。
+lengthy|a|長ったらしい|After a lengthy discussion, they reached an agreement.|長い話し合いの後、彼らは合意に達した。
+rarely|d|めったに～ない|The store rarely offers discounts.|その店はめったに割引をしない。
+oversee|v|全体を管理する|Mr. Cole will oversee the construction project.|コールさんが建設計画全体を管理する。
+turnover|n|離職率|The restaurant has a high employee turnover.|そのレストランは従業員の離職率が高い。
+tedious|a|退屈な|Entering the data by hand is tedious.|データを手で入力するのは退屈だ。
+commitment|n|献身|We thank you for your commitment to the company.|会社への献身に感謝します。
+utilize|v|活用する|The team utilized solar power to cut costs.|そのチームは費用を減らすために太陽光発電を活用した。
+surpass|v|しのぐ|This year's sales surpassed last year's record.|今年の売上は去年の記録をしのいだ。
+concise|a|簡潔な|Please keep your answers concise.|答えは簡潔にしてください。

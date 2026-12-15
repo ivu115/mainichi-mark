@@ -1,0 +1,94 @@
+// 出題・復習・記録の計算だけを置く（画面と通信は app.js）。test.mjs からも使う
+// 1日分の記録: { date, set: [{ id, x? }], answers: { id: { pick, ok, ms, at } }, flags: [id], updatedAt }
+//   x: その日の分が終わった後に、追加で解いた復習
+const COUNT = { vocab: 10, p5: 10 };
+const REVIEW_MAX = { vocab: 4, p5: 4, long: 2 };  // 1日に混ぜる復習の上限
+const GAP = [1, 2, 4];  // 間違えた日から 1日後、3日後、7日後になる間隔
+
+const pad = n => String(n).padStart(2, '0');
+const dateStr = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+function addDays(s, n) {
+  const [y, m, d] = s.split('-').map(Number);
+  return dateStr(new Date(y, m - 1, d + n));
+}
+const dayDiff = (a, b) => Math.round((Date.parse(b + 'T00:00Z') - Date.parse(a + 'T00:00Z')) / 86400000);
+const typeOf = id => ({ v: 'vocab', p: 'p5', l: 'long' })[id[0]];
+const setOf = id => id.split('-')[0];  // 長文の設問 l001-2 → 長文 l001
+
+// days: { 日付: 記録 }。日付順に { id, date, ok } を並べる
+function trail(days) {
+  return Object.keys(days).sort().flatMap(date =>
+    Object.entries(days[date].answers).map(([id, a]) => ({ id, date, ok: a.ok })));
+}
+
+// 復習待ちの問題。間違えると最初から、復習で3回続けて正解すると終わり
+function reviews(days) {
+  const s = {};
+  for (const { id, date, ok } of trail(days)) {
+    if (!ok) s[id] = { id, step: 0, due: addDays(date, GAP[0]) };
+    else if (s[id]) {
+      const step = s[id].step + 1;
+      if (step >= GAP.length) delete s[id];
+      else s[id] = { id, step, due: addDays(date, GAP[step]) };
+    }
+  }
+  return Object.values(s).sort((a, b) => a.due.localeCompare(b.due) || a.id.localeCompare(b.id));
+}
+
+// その日の問題を決める。その日より前の記録だけから決まるので、どの端末でも同じになる
+function buildSet(Q, days, date) {
+  const past = Object.fromEntries(Object.entries(days).filter(([d]) => d < date));
+  const last = {};
+  for (const h of trail(past)) last[h.id] = h.date;
+  const known = new Set([...Q.vocab, ...Q.p5, ...Q.long.flatMap(l => l.qs)].map(q => q.id));
+  const waiting = reviews(past).filter(r => known.has(r.id));
+  const due = waiting.filter(r => r.due <= date);
+  const busy = new Set(waiting.map(r => r.id));
+  const oldest = (a, b) => last[a].localeCompare(last[b]) || a.localeCompare(b);
+
+  const pick = type => {
+    const ids = due.filter(r => typeOf(r.id) === type).slice(0, REVIEW_MAX[type]).map(r => r.id);
+    const all = Q[type].map(q => q.id);
+    const fresh = all.filter(id => !last[id]);
+    // 新しい問題がなくなったら、解いてから日がたったものに戻る
+    const again = all.filter(id => last[id] && !busy.has(id)).sort(oldest);
+    return [...ids, ...fresh, ...again].slice(0, COUNT[type]);
+  };
+
+  const longDue = due.filter(r => typeOf(r.id) === 'long');
+  const back = longDue.filter(r => setOf(r.id) === setOf(longDue[0].id)).slice(0, REVIEW_MAX.long).map(r => r.id);
+  const open = Q.long.find(l => l.qs.some(q => !last[q.id]));
+  let next = [];
+  if (open) next = open.qs.filter(q => !last[q.id]).map(q => q.id);
+  else {
+    const rest = Q.long.filter(l => !l.qs.some(q => busy.has(q.id))).sort((a, b) => oldest(a.qs[0].id, b.qs[0].id));
+    if (rest.length) next = rest[0].qs.map(q => q.id);
+  }
+  return [...pick('vocab'), ...pick('p5'), ...back, ...next].map(id => ({ id }));
+}
+
+const newDay = (Q, days, date) => ({ date, set: buildSet(Q, days, date), answers: {}, flags: [], updatedAt: '' });
+const core = day => day.set.filter(s => !s.x);
+const isDone = day => core(day).length > 0 && core(day).every(s => day.answers[s.id]);
+function score(day, type) {
+  const a = day.set.filter(s => !type || typeOf(s.id) === type).map(s => day.answers[s.id]).filter(Boolean);
+  return { n: a.length, ok: a.filter(x => x.ok).length, ms: a.reduce((t, x) => t + x.ms, 0) };
+}
+
+// 2つの端末の記録を合わせる。同じ問題は先に答えたほうを残す
+function mergeDay(a, b) {
+  if (!a || !b) return a || b;
+  const answers = { ...a.answers };
+  for (const [id, x] of Object.entries(b.answers)) if (!answers[id] || x.at < answers[id].at) answers[id] = x;
+  const count = d => Object.keys(d.answers).length;
+  const [first, second] = count(b) > count(a) ? [b, a] : [a, b];
+  const set = [...first.set];
+  for (const s of second.set) if (answers[s.id] && !set.some(t => t.id === s.id)) set.push({ ...s, x: 1 });
+  return { date: a.date, set, answers, flags: [...new Set([...a.flags, ...b.flags])].sort(), updatedAt: a.updatedAt > b.updatedAt ? a.updatedAt : b.updatedAt };
+}
+const sameDay = (a, b) => {
+  const key = d => JSON.stringify([d.set, Object.entries(d.answers).sort(([x], [y]) => x.localeCompare(y)).map(([id, x]) => [id, x.pick, x.ok, x.ms, x.at]), [...d.flags].sort()]);
+  return key(a) === key(b);
+};
+
+if (typeof module !== 'undefined') module.exports = { dateStr, addDays, dayDiff, typeOf, setOf, reviews, buildSet, newDay, core, isDone, score, mergeDay, sameDay };
