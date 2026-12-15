@@ -6,7 +6,7 @@ const require = createRequire(import.meta.url);
 const Q = require('./questions.js'), L = require('./logic.js');
 
 const all = [...Q.vocab, ...Q.p5, ...Q.long.flatMap(l => l.qs)];
-const day = (date, answers) => ({ date, set: Object.keys(answers).map(id => ({ id })), answers: Object.fromEntries(Object.entries(answers).map(([id, ok]) => [id, { pick: 0, ok, ms: 1000, at: date + 'T00:00:00Z' }])), flags: [], updatedAt: date });
+const day = (date, answers) => ({ date, set: Object.keys(answers).map(id => ({ id })), answers: Object.fromEntries(Object.entries(answers).map(([id, ok]) => [id, { pick: 0, ok, ms: 1000, at: date + 'T00:00:00Z' }])), flags: {}, updatedAt: date });
 const solve = (d, ok) => { for (const s of d.set) d.answers[s.id] = { pick: 0, ok: ok(s.id), ms: 1000, at: d.date + 'T00:00:00Z' }; };
 
 test('問題の番号と選択肢', () => {
@@ -69,9 +69,16 @@ test('途中でやめた問題は、次の日にまた出る', () => {
 
 test('2台の記録を合わせても答えが消えない', () => {
   const a = L.newDay(Q, {}, '2026-12-17'), b = structuredClone(a);
-  a.answers.v001 = { pick: 1, ok: true, ms: 1, at: '2' }; a.flags = ['v001'];
+  a.answers.v001 = { pick: 1, ok: true, ms: 1, at: '2' }; a.flags = { v001: { on: true, at: '1' } };
   b.answers.v001 = { pick: 2, ok: false, ms: 1, at: '1' }; b.answers.v002 = { pick: 0, ok: true, ms: 1, at: '3' };
   const m = L.mergeDay(a, b);
-  assert.deepEqual([Object.keys(m.answers).length, m.answers.v001.ok, m.flags], [2, false, ['v001']]);
+  assert.deepEqual([Object.keys(m.answers).length, m.answers.v001.ok, L.flagged(m, 'v001')], [2, false, true]);
   assert.ok(L.sameDay(m, L.mergeDay(b, a)));
+});
+
+test('報告の取り消しは、合わせたあとも取り消されたまま', () => {
+  const old = L.norm({ ...L.newDay(Q, {}, '2026-12-17'), flags: ['p003'] }), undone = structuredClone(old);
+  assert.ok(L.flagged(old, 'p003'));
+  undone.flags.p003 = { on: false, at: '2026-12-17T01:00:00Z' };
+  assert.ok(!L.flagged(L.mergeDay(old, undone), 'p003') && !L.flagged(L.mergeDay(undone, old), 'p003'));
 });

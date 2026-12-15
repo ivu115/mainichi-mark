@@ -16,7 +16,7 @@ body {
   font: 16px/1.65 "BIZ UDPGothic", "Hiragino Sans", sans-serif; -webkit-tap-highlight-color: transparent;
   padding: calc(12px + env(safe-area-inset-top)) 12px calc(76px + env(safe-area-inset-bottom));
 }
-body.quiz { padding-bottom: calc(12px + env(safe-area-inset-bottom)); }
+body.quiz { padding-bottom: calc(100px + env(safe-area-inset-bottom)); }
 button, input { font: inherit; color: inherit; }
 button { cursor: pointer; touch-action: manipulation; }
 :focus-visible { outline: 3px solid var(--line); outline-offset: 2px; }
@@ -24,7 +24,7 @@ h2, h3 { margin: 0; line-height: 1.25; }
 h2 { font-size: 26px; }
 
 #app { max-width: 480px; margin: 0 auto; background: var(--paper); border-radius: 24px; padding: 22px 18px 24px; }
-#app.move > * { animation: in .28s ease-out; }
+#app.move > :not(.foot) { animation: in .28s ease-out; }
 @keyframes in { from { transform: translateY(10px); } }
 #nav {
   position: fixed; inset: auto 0 0; display: grid; grid-template-columns: repeat(4, 1fr); background: var(--paper);
@@ -80,8 +80,11 @@ h2 { font-size: 26px; }
 .why p { margin: 0 0 10px; }
 .why p.sub { margin: 0 0 10px; }
 .again { background: var(--mark); padding: 8px 12px; border-radius: 4px; font-size: 15px; }
-.flag { border: 0; background: none; padding: 10px 0; min-height: 44px; font-size: 14px; color: var(--sub); text-decoration: underline; }
-.foot { position: sticky; bottom: 0; margin: 0 -18px -24px; padding: 0 18px calc(18px); background: var(--paper); border-radius: 0 0 24px 24px; }
+.head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.flag { border: 0; background: none; padding: 0; min-height: 44px; font-size: 13px; color: var(--sub); text-decoration: underline; }
+/* 「答え合わせ」と「次の問題へ」は、いつも画面の同じ位置に置く */
+.foot { position: fixed; inset: auto 0 0; padding: 12px 30px calc(12px + env(safe-area-inset-bottom)); background: var(--paper); border-top: 1.5px solid var(--line); }
+.foot .go { max-width: 444px; margin: 0 auto; }
 
 /* 結果・復習・記録・設定 */
 .score { font-size: 68px; font-weight: 700; line-height: 1; margin: 14px 0 4px; }
@@ -91,10 +94,12 @@ h2 { font-size: 26px; }
 .rate > :last-child { text-align: right; }
 .part { font-size: 18px; margin: 22px 0 0; }
 .item { padding: 12px 0; border-bottom: 1px dashed var(--line); font-size: 15px; overflow-wrap: anywhere; }
+.odd { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.undo { flex: none; min-height: 44px; padding: 0 14px; border: 1.5px solid var(--line); border-radius: 22px; background: none; font-size: 14px; }
 .item small { display: block; font-size: 13px; color: var(--sub); }
 label { display: block; font-size: 14px; margin-top: 14px; }
 input { display: block; width: 100%; min-height: 48px; margin-top: 4px; padding: 8px 12px; border: 1.5px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); font-size: 16px; }
 a { color: inherit; }
 #toast { position: fixed; left: 16px; right: 16px; bottom: calc(84px + env(safe-area-inset-bottom)); max-width: 420px; margin: 0 auto; padding: 12px 16px; border-radius: 10px; background: var(--lead); color: var(--on-lead); font-size: 14px; visibility: hidden; }
 #toast.show { visibility: visible; }
-@media (prefers-reduced-motion: reduce) { #app.move > * { animation: none; } }
+@media (prefers-reduced-motion: reduce) { #app.move > :not(.foot) { animation: none; } }

@@ -1,6 +1,6 @@
 // 毎日マーク — 答えは端末にすぐ保存し、GitHub の非公開リポジトリ study-data に1日1ファイルで同期する
 // 保存名はすべて mm: で始める（同じアドレスで公開しているほかのアプリのデータには触らない）
-const APP_VERSION = '2026-12-17a';  // 公開するたびに sw.js の CACHE と一緒に上げる
+const APP_VERSION = '2026-12-17b';  // 公開するたびに sw.js の CACHE と一緒に上げる
 const PRE = 'mm:';
 const LABEL = { vocab: '単語', p5: 'Part 5', long: '長文' };
 
@@ -18,7 +18,7 @@ for (const l of QUESTIONS.long) l.qs.forEach((q, i) => { BY_ID[q.id] = { ...q, l
 const DEFAULTS = { owner: 'ivu115', repo: 'study-data', branch: 'main', token: '', exam: '2027-01-16' };
 let settings = { ...DEFAULTS, ...load('settings', {}) };
 let days = {};
-for (const k of Object.keys(localStorage)) if (/^mm:day:\d{4}-\d{2}-\d{2}$/.test(k)) { const d = load(k.slice(3), null); if (d) days[d.date] = d; }
+for (const k of Object.keys(localStorage)) if (/^mm:day:\d{4}-\d{2}-\d{2}$/.test(k)) { const d = load(k.slice(3), null); if (d) days[d.date] = norm(d); }
 
 let tab = 'home';
 let quiz = null;  // { day, queue: [id], i, pick, checked, ms, since }
@@ -59,7 +59,7 @@ async function getDay(date) {
   if (res.status === 404) return null;
   if (!res.ok) throw new Error(`GitHub ${res.status}`);
   const j = await res.json();
-  return { sha: j.sha, day: JSON.parse(unb64(j.content)) };
+  return { sha: j.sha, day: norm(JSON.parse(unb64(j.content))) };
 }
 // 相手側の記録と合わせてから書く。ほぼ同時に書かれていたら、もう一度合わせ直す
 async function syncDay(date) {
@@ -163,8 +163,10 @@ const V = {
   record() {
     const list = Object.values(days).filter(d => Object.keys(d.answers).length).sort((a, b) => b.date.localeCompare(a.date));
     if (!list.length) return '<h2>記録</h2><p class="sub">まだありません。解いた日の正解数と時間がここに残ります。</p>';
+    const odd = list.flatMap(d => Object.keys(d.flags).filter(id => flagged(d, id)).map(id => [d.date, id]));
     const sum = list.reduce((t, d) => t + score(d).n, 0);
-    return `<h2>記録</h2><p class="sub">${list.length}日で${sum}問解きました</p>${list.map(d => { const s = score(d); return `<div class="item">${md(d.date)}　${s.ok} / ${s.n}問 正解<small>${time(s.ms)}${isDone(d) ? '' : '　途中まで'}</small></div>`; }).join('')}`;
+    return `<h2>記録</h2><p class="sub">${list.length}日で${sum}問解きました</p>${list.map(d => { const s = score(d); return `<div class="item">${md(d.date)}　${s.ok} / ${s.n}問 正解<small>${time(s.ms)}${isDone(d) ? '' : '　途中まで'}</small></div>`; }).join('')}
+      ${odd.length ? `<h3 class="part">おかしいと報告した問題</h3>${odd.map(([date, id]) => `<div class="item odd"><div>${esc(title(id))}<small>${md(date)}</small></div><button class="undo" data-unflag="${id}" data-date="${date}">取り消す</button></div>`).join('')}` : ''}`;
   },
   settings() {
     return `<h2>設定</h2>
@@ -193,7 +195,7 @@ function docHTML(q) {
   return `<div class="doc" lang="en">${q.long.part === 6 ? t.replace(/\[([1-4])\]/g, (_, n) => `<span class="blank ${+n === q.no ? 'now' : ''}">${n}</span>`) : t}</div>`;
 }
 function quizHTML() {
-  const id = quiz.queue[quiz.i], q = BY_ID[id], { pick, checked } = quiz, ok = pick === q.a, flagged = quiz.day.flags.includes(id);
+  const id = quiz.queue[quiz.i], q = BY_ID[id], { pick, checked } = quiz, ok = pick === q.a;
   const again = trail(days).some(h => h.id === id && h.date < quiz.day.date);
   const kind = q.w ? '単語　意味を選ぶ' : q.long ? `Part ${q.long.part}　${q.long.kind}` : 'Part 5　短文穴埋め';
   const body = q.w ? `<p class="word" lang="en">${esc(q.w)}</p><p class="eg" lang="en">${esc(q.en)}</p>`
@@ -202,7 +204,7 @@ function quizHTML() {
   return `<div class="bar"><button data-do="quit" aria-label="中断して今日の画面に戻る">×</button><div class="track"><b style="width:${(quiz.i + (checked ? 1 : 0)) / quiz.queue.length * 100}%"></b></div><span>${quiz.i + 1} / ${quiz.queue.length}</span></div>
     <p class="kind">${kind}${again ? '　復習' : ''}</p>${body}
     <div ${q.w ? '' : 'lang="en"'}>${q.c.map((c, i) => `<button class="choice ${checked && i === q.a ? 'hit' : ''}" data-pick="${i}" aria-pressed="${pick === i}" ${checked ? 'disabled' : ''}><span class="o ${pick === i ? 'on' : ''}">${'ABCD'[i]}</span><span>${esc(c)}</span>${checked && i === q.a ? '<em lang="ja">正解</em>' : checked && pick === i ? '<em lang="ja">選んだ答え</em>' : ''}</button>`).join('')}</div>
-    ${checked ? `<div class="why" id="why"><h3>${ok ? '正解' : '不正解'}</h3>${q.why ? `<p>${esc(q.why)}</p>` : ''}<p>${esc(q.jp)}</p>${q.tag ? `<p class="sub">分野：${esc(q.tag)}</p>` : ''}${ok ? '' : '<p class="again">明日もう一度出ます</p>'}<button class="flag" data-do="flag">${flagged ? '報告しました（取り消す）' : 'この問題はおかしい'}</button></div>` : ''}
+    ${checked ? `<div class="why" id="why"><div class="head"><h3>${ok ? '正解' : '不正解'}</h3><button class="flag" data-do="flag">${flagged(quiz.day, id) ? '報告を取り消す' : 'この問題はおかしい'}</button></div>${q.why ? `<p>${esc(q.why)}</p>` : ''}<p>${esc(q.jp)}</p>${q.tag ? `<p class="sub">分野：${esc(q.tag)}</p>` : ''}${ok ? '' : '<p class="again">明日もう一度出ます</p>'}</div>` : ''}
     <div class="foot">${checked ? `<button class="go" data-do="next">${quiz.i + 1 < quiz.queue.length ? '次の問題へ' : '結果を見る'}</button>` : `<button class="go" data-do="check" ${pick == null ? 'disabled' : ''}>答え合わせ</button>`}</div>`;
 }
 
@@ -227,6 +229,8 @@ function begin(day, queue) {
 let shownDate = today();  // 結果を出す日（日付が変わる前に始めた分にも対応）
 function leave(to) { shownDate = quiz.day.date; quiz = null; tab = to; draw(true); sync(); }
 
+function setFlag(day, id, on) { day.flags[id] = { on, at: new Date().toISOString() }; keep(day); }
+
 const DO = {
   start() { const day = todayDay(); begin(day, day.set.filter(s => !day.answers[s.id] && BY_ID[s.id]).map(s => s.id)); },
   extra() {
@@ -239,6 +243,7 @@ const DO = {
     clock.stop();
     const id = quiz.queue[quiz.i], q = BY_ID[id];
     quiz.checked = true;
+    quiz.checkedAt = Date.now();
     quiz.day.answers[id] = { pick: quiz.pick, ok: quiz.pick === q.a, ms: Math.min(quiz.ms, 300000), at: new Date().toISOString() };
     keep(quiz.day);
     draw();
@@ -246,6 +251,8 @@ const DO = {
     if (h.bottom > innerHeight - foot) scrollBy({ top: Math.min(h.bottom - innerHeight + foot + 8, h.top - 80) });
   },
   next() {
+    // 「答え合わせ」と同じ場所なので、続けて2回押しても解説を飛ばさない
+    if (Date.now() - quiz.checkedAt < 500) return;
     if (quiz.i + 1 >= quiz.queue.length) return leave('result');
     const same = setOf(quiz.queue[quiz.i]) === setOf(quiz.queue[quiz.i + 1]);
     Object.assign(quiz, { i: quiz.i + 1, pick: null, checked: false, ms: 0, since: 0 });
@@ -255,10 +262,9 @@ const DO = {
   },
   quit() { leave('home'); },
   flag() {
-    const id = quiz.queue[quiz.i], f = quiz.day.flags;
-    quiz.day.flags = f.includes(id) ? f.filter(x => x !== id) : [...f, id];
-    keep(quiz.day); draw();
-    toast(quiz.day.flags.includes(id) ? '記録しました。次に問題を足すときに見直します' : '取り消しました');
+    const id = quiz.queue[quiz.i], y = scrollY;
+    setFlag(quiz.day, id, !flagged(quiz.day, id)); draw(); scrollTo(0, y);
+    toast(flagged(quiz.day, id) ? '記録しました。次に問題を足すときに見直します' : '取り消しました');
   },
   async settings() {
     const v = id => $('#' + id).value.trim(), old = settings;
@@ -279,6 +285,7 @@ document.addEventListener('click', e => {
   if (!b || b.disabled) return;
   if (b.dataset.tab) { tab = b.dataset.tab; draw(true); }
   else if (b.dataset.pick) { const y = scrollY; quiz.pick = +b.dataset.pick; draw(); scrollTo(0, y); }
+  else if (b.dataset.unflag) { const y = scrollY; setFlag(days[b.dataset.date], b.dataset.unflag, false); draw(); scrollTo(0, y); toast('取り消しました'); sync(); }
   else if (b.dataset.do) DO[b.dataset.do]();
 });
 

@@ -1,5 +1,5 @@
 // 出題・復習・記録の計算だけを置く（画面と通信は app.js）。test.mjs からも使う
-// 1日分の記録: { date, set: [{ id, x? }], answers: { id: { pick, ok, ms, at } }, flags: [id], updatedAt }
+// 1日分の記録: { date, set: [{ id, x? }], answers: { id: { pick, ok, ms, at } }, flags: { id: { on, at } }, updatedAt }
 //   x: その日の分が終わった後に、追加で解いた復習
 const COUNT = { vocab: 10, p5: 10 };
 const REVIEW_MAX = { vocab: 4, p5: 4, long: 2 };  // 1日に混ぜる復習の上限
@@ -67,7 +67,10 @@ function buildSet(Q, days, date) {
   return [...pick('vocab'), ...pick('p5'), ...back, ...next].map(id => ({ id }));
 }
 
-const newDay = (Q, days, date) => ({ date, set: buildSet(Q, days, date), answers: {}, flags: [], updatedAt: '' });
+const newDay = (Q, days, date) => ({ date, set: buildSet(Q, days, date), answers: {}, flags: {}, updatedAt: '' });
+// 「おかしい」の報告は、最初の版では番号の配列だった。取り消しを残せる形にそろえる
+const norm = day => Array.isArray(day.flags) ? { ...day, flags: Object.fromEntries(day.flags.map(id => [id, { on: true, at: '' }])) } : day;
+const flagged = (day, id) => !!day.flags[id]?.on;
 const core = day => day.set.filter(s => !s.x);
 const isDone = day => core(day).length > 0 && core(day).every(s => day.answers[s.id]);
 function score(day, type) {
@@ -78,17 +81,19 @@ function score(day, type) {
 // 2つの端末の記録を合わせる。同じ問題は先に答えたほうを残す
 function mergeDay(a, b) {
   if (!a || !b) return a || b;
+  const flags = { ...a.flags };
+  for (const [id, f] of Object.entries(b.flags)) if (!flags[id] || f.at > flags[id].at) flags[id] = f;
   const answers = { ...a.answers };
   for (const [id, x] of Object.entries(b.answers)) if (!answers[id] || x.at < answers[id].at) answers[id] = x;
   const count = d => Object.keys(d.answers).length;
   const [first, second] = count(b) > count(a) ? [b, a] : [a, b];
   const set = [...first.set];
   for (const s of second.set) if (answers[s.id] && !set.some(t => t.id === s.id)) set.push({ ...s, x: 1 });
-  return { date: a.date, set, answers, flags: [...new Set([...a.flags, ...b.flags])].sort(), updatedAt: a.updatedAt > b.updatedAt ? a.updatedAt : b.updatedAt };
+  return { date: a.date, set, answers, flags, updatedAt: a.updatedAt > b.updatedAt ? a.updatedAt : b.updatedAt };
 }
 const sameDay = (a, b) => {
-  const key = d => JSON.stringify([d.set, Object.entries(d.answers).sort(([x], [y]) => x.localeCompare(y)).map(([id, x]) => [id, x.pick, x.ok, x.ms, x.at]), [...d.flags].sort()]);
+  const key = d => JSON.stringify([d.set, Object.entries(d.answers).sort(([x], [y]) => x.localeCompare(y)).map(([id, x]) => [id, x.pick, x.ok, x.ms, x.at]), Object.entries(d.flags).sort(([x], [y]) => x.localeCompare(y)).map(([id, f]) => [id, f.on, f.at])]);
   return key(a) === key(b);
 };
 
-if (typeof module !== 'undefined') module.exports = { dateStr, addDays, dayDiff, typeOf, setOf, reviews, buildSet, newDay, core, isDone, score, mergeDay, sameDay };
+if (typeof module !== 'undefined') module.exports = { dateStr, addDays, dayDiff, typeOf, setOf, reviews, buildSet, newDay, core, isDone, score, mergeDay, sameDay, norm, flagged };
