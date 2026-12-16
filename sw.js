@@ -1,6 +1,6 @@
 // オフラインでも解けるように、アプリ本体と問題を保存する（GitHub API は通さない）
 const NAME = 'mainichi-mark-';
-const CACHE = NAME + '2026-12-17c';
+const CACHE = NAME + '2026-12-17d';
 const SHELL = ['./', 'index.html', 'style.css', 'questions.js', 'logic.js', 'app.js', 'manifest.json', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => e.waitUntil(

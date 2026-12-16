@@ -1,6 +1,7 @@
 // questions/ の原稿から questions.js を作る。`node build.mjs`、答えを伏せた確認用の一覧は `node build.mjs --blind`
 import { readFileSync, writeFileSync } from 'node:fs';
 import long from './questions/long.mjs';
+import hi from './questions/higengo.mjs';
 
 const rows = f => readFileSync(new URL(`./questions/${f}`, import.meta.url), 'utf8').split(/\r?\n/).filter(l => l && !l.startsWith('#')).map(l => l.split('|'));
 const die = m => { throw new Error(m); };
@@ -61,16 +62,60 @@ const sets = long.map((l, i) => {
   return { id, lv: l.lv || 1, part: l.part, kind: l.kind, text: l.text, qs: l.qs.map((q, k) => ({ id: `${id}-${k + 1}`, q: q.q, ...place(`${id}-${k + 1}`, q.c), tag: q.tag, why: q.why, jp: q.jp })) };
 });
 
-if (process.argv.includes('--blind')) {
+// ---------- SPI ----------
+// 60問ごとに、分野が順番に出るよう並べる。問題番号が変わらないよう、60問ずつ足す
+function mix(list, tagOf) {
+  const out = [];
+  for (let i = 0; i < list.length; i += 60) {
+    const g = Map.groupBy(list.slice(i, i + 60), tagOf), q = [...g.values()].map(x => [...x]);
+    while (q.some(x => x.length)) for (const x of q) if (x.length) out.push(x.shift());
+  }
+  return out;
+}
+// 同じ単位の数値だけの選択肢は小さい順に、ほかは混ぜて並べる
+function num(s) {
+  const m = s.match(/^([\d,.]+)(?:\/(\d+))?(\D*)$/);
+  return m && { v: +m[1].replaceAll(',', '') / (m[2] || 1), u: m[3] };
+}
+function placeSpi(id, choices) {
+  if (choices.length < 4 || choices.length > 5 || new Set(choices).size !== choices.length) die(`${id}: 選択肢の数、または重複`);
+  const n = choices.map(num), same = n.every(x => x && x.u === n[0].u);
+  // 人や店の記号（P、Q、R…）はABC順にし、「決まらない」などは最後に置く
+  const names = choices.filter(x => /^[A-Z]$/.test(x)).sort();
+  const c = same ? [...choices].sort((a, b) => num(a).v - num(b).v) : names.length >= 4 ? [...names, ...choices.filter(x => !names.includes(x))] : shuffle(choices, rng(id));
+  return { c, a: c.indexOf(choices[0]) };
+}
+const KANA = [...'アイウエ'];
+const gengo = mix(rows('gengo.txt'), x => x[0]).map(([tag, q, opts, why, nth], i) => {
+  const id = no('g', i);
+  if (!why) die(`${id}: 列が足りない`);
+  if (tag !== '文の並べ替え') return { id, tag, q: q.replaceAll('\\n', '\n'), ...placeSpi(id, opts.split(';')), why };
+  const right = opts.split('/'), mixed = shuffle(right, rng(id));
+  if (right.length !== 4) die(`${id}: 語句が4つない`);
+  return { id, tag, q: `意味が通るように、ア〜エを並べてください。${nth}番目に来るものはどれか。\n${q}（　　）${why}\n${mixed.map((x, k) => `${KANA[k]}　${x}`).join('\n')}`,
+    c: KANA, a: mixed.indexOf(right[nth - 1]), why: `${right.map(x => KANA[mixed.indexOf(x)]).join(' → ')}\n${q}${right.join('')}${why}` };
+});
+const higengo = mix(hi, x => x.tag).map((x, i) => {
+  const id = no('n', i), got = x.calc(x.c), n = num(x.c[0]);
+  // 検算の答えが、正解として書いた選択肢と同じか
+  const ok = typeof got === 'number' ? n && Math.abs(n.v - got) < 1e-9 : got.replaceAll(',', '') === x.c[0].replaceAll(',', '');
+  if (!ok) die(`${id} ${x.q.slice(0, 30)}: 検算は ${got}、原稿は ${x.c[0]}`);
+  return { id, tag: x.tag, q: x.q, table: x.table, ...placeSpi(id, x.c), why: x.why };
+});
+
+if (process.argv.includes('--blind-spi')) {
+  console.log([...gengo, ...higengo].map(x => `${x.id} ${x.table ? x.table.map(r => r.join(' ')).join(' / ') + ' ' : ''}${x.q}\n  ${x.c.map((c, i) => `${i + 1}) ${c}`).join('  ')}`).join('\n'));
+} else if (process.argv.includes('--blind')) {
   const L = 'ABCD', opt = x => x.c.map((c, i) => `${L[i]}) ${c}`).join('  ');
   console.log(p5.map(x => `${x.id} ${x.q}\n  ${opt(x)}`).join('\n'));
   console.log(sets.flatMap(s => s.qs.map(x => `${x.id} ${x.q}\n  ${opt(x)}`)).join('\n'));
 } else if (process.argv.includes('--vocab')) {
   console.log(vocab.map(x => `${x.w}: ${x.c[x.a]} / ${x.c.filter((_, i) => i !== x.a).join('、')}`).join('\n'));
 } else {
-  const body = { vocab, p5, long: sets };
+  const body = { vocab, p5, long: sets, gengo, higengo };
   writeFileSync(new URL('./questions.js', import.meta.url), `// build.mjs が作るファイル。直接編集しない\nconst QUESTIONS = ${JSON.stringify(body)};\nif (typeof module !== 'undefined') module.exports = QUESTIONS;\n`);
   const all = [...vocab, ...p5, ...sets.flatMap(s => s.qs)], pos = [0, 0, 0, 0];
   all.forEach(x => pos[x.a]++);
   console.log(`単語 ${vocab.length}、Part 5 ${p5.length}、長文 ${sets.length}題 ${sets.reduce((n, s) => n + s.qs.length, 0)}問。正解の位置 A${pos[0]} B${pos[1]} C${pos[2]} D${pos[3]}`);
+  console.log(`SPI 言語 ${gengo.length}、非言語 ${higengo.length}（全問検算済み）。正解の位置 ${[0, 1, 2, 3, 4].map(k => [...gengo, ...higengo].filter(x => x.a === k).length).join(' ')}`);
 }

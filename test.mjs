@@ -5,13 +5,13 @@ import assert from 'node:assert/strict';
 const require = createRequire(import.meta.url);
 const Q = require('./questions.js'), L = require('./logic.js');
 
-const all = [...Q.vocab, ...Q.p5, ...Q.long.flatMap(l => l.qs)];
+const spi = [...Q.gengo, ...Q.higengo], all = [...Q.vocab, ...Q.p5, ...Q.long.flatMap(l => l.qs), ...spi];
 const day = (date, answers) => ({ date, set: Object.keys(answers).map(id => ({ id })), answers: Object.fromEntries(Object.entries(answers).map(([id, ok]) => [id, { pick: 0, ok, ms: 1000, at: date + 'T00:00:00Z' }])), flags: {}, updatedAt: date });
 const solve = (d, ok) => { for (const s of d.set) d.answers[s.id] = { pick: 0, ok: ok(s.id), ms: 1000, at: d.date + 'T00:00:00Z' }; };
 
 test('問題の番号と選択肢', () => {
   assert.equal(new Set(all.map(q => q.id)).size, all.length);
-  for (const q of all) { assert.equal(new Set(q.c).size, 4, q.id); assert.ok(q.a >= 0 && q.a < 4, q.id); }
+  for (const q of all) { assert.equal(new Set(q.c).size, q.c.length, q.id); assert.ok(q.c.length === 4 || (q.c.length === 5 && spi.includes(q)), q.id); assert.ok(q.a >= 0 && q.a < q.c.length, q.id); }
 });
 
 test('1日目は単語10、Part 5 10、長文2題（Part 6とPart 7）', () => {
@@ -95,4 +95,51 @@ test('報告の取り消しは、合わせたあとも取り消されたまま',
   assert.ok(L.flagged(old, 'p003'));
   undone.flags.p003 = { on: false, at: '2026-12-17T01:00:00Z' };
   assert.ok(!L.flagged(L.mergeDay(old, undone), 'p003') && !L.flagged(L.mergeDay(undone, old), 'p003'));
+});
+
+const solveSpi = (d, ok) => { for (const s of d.spi) d.answers[s.id] = { pick: 0, ok: ok(s.id), ms: 1000, at: d.date + 'T00:00:00Z' }; };
+
+test('SPIは言語3問と非言語3問。全問正解なら20日間、同じ問題は出ず、1日の中で分野も重ならない', () => {
+  const days = {}, seen = new Set(), tag = Object.fromEntries(spi.map(q => [q.id, q.tag]));
+  for (let i = 0, d = '2026-12-17'; i < 20; i++, d = L.addDays(d, 1)) {
+    const x = L.newDay(Q, days, d), ids = x.spi.map(s => s.id);
+    assert.deepEqual(ids.map(id => id[0]).join(''), 'gggnnn', d);
+    assert.equal(new Set(ids.map(id => tag[id])).size, 6, d + ids);
+    for (const id of ids) { assert.ok(!seen.has(id), id); seen.add(id); }
+    solveSpi(x, () => true); days[d] = x;
+  }
+  assert.equal(seen.size, 120);
+});
+
+test('SPIの間違いは翌日のSPIに出て、TOEICの問題は変わらない', () => {
+  const x = L.newDay(Q, {}, '2026-12-17'), y = structuredClone(x), miss = x.spi[4].id;
+  for (const d of [x, y]) solve(d, () => true);
+  solveSpi(x, id => id !== miss);
+  const a = L.newDay(Q, { '2026-12-17': x }, '2026-12-18'), b = L.newDay(Q, { '2026-12-17': y }, '2026-12-18');
+  assert.ok(a.spi.some(s => s.id === miss) && a.spi.length === 6);
+  assert.deepEqual(a.set, b.set);
+});
+
+test('6割正解で60日続けても、SPIは毎日6問で重複しない', () => {
+  const days = {}; let k = 0;
+  for (let i = 0, d = '2026-12-17'; i < 60; i++, d = L.addDays(d, 1)) {
+    const x = L.newDay(Q, days, d);
+    assert.equal(new Set(x.spi.map(s => s.id)).size, 6, d);
+    solveSpi(x, () => (k = (k * 7 + 3) % 101) % 10 < 6); days[d] = x;
+  }
+});
+
+test('両方解いた日だけ終わり。SPIがなかった日はTOEICだけでよい', () => {
+  const x = L.newDay(Q, {}, '2026-12-17'); solve(x, () => true);
+  assert.ok(L.isDone(x) && !L.isDone(x, 'spi') && !L.allDone(x));
+  solveSpi(x, () => true); assert.ok(L.allDone(x));
+  assert.equal(L.score(x, 'spi').n, 6); assert.equal(L.score(x).n, L.score(x, 'toeic').n + 6);
+  const { spi: _, ...old } = L.newDay(Q, {}, '2026-12-16'); solve(old, () => true);
+  assert.ok(L.allDone(old)); assert.equal(L.score(old, 'spi').n, 0);
+});
+
+test('SPIのない版の記録と合わせても、SPIの問題と答えが消えない', () => {
+  const x = L.newDay(Q, {}, '2026-12-17'), { spi: _, ...old } = structuredClone(x); solveSpi(x, () => true);
+  for (const m of [L.mergeDay(x, old), L.mergeDay(old, x)]) { assert.deepEqual(m.spi, x.spi); assert.equal(L.score(m, 'spi').n, 6); assert.ok(L.sameDay(m, x)); }
+  assert.ok(!('spi' in L.mergeDay(old, structuredClone(old))));
 });
